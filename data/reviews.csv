@@ -1,0 +1,1453 @@
+review_id,date,text,theme,sentiment
+R00001,2026-09-07,"seriously. super fast delivery, hot food, happy",,
+R00002,2026-09-07,3rd time this month. wrong order delivered. for rs 400!. kya bakwas hai...,,
+R00003,2026-09-07,"Bhai. garam khana chahiye tha, thanda mila. kya bakwas hai",,
+R00004,2026-09-07,rider was very polite. bit pricey but ok. will order again,,
+R00005,2026-09-07,average taste. ok,,
+R00006,2026-09-07,honestly. wrrrong order delivered. also support agent was so rude,,
+R00007,2026-09-07,burger was undercooked. never ordering again,,
+R00008,2026-09-07,ordered for my family. where is my coke?? not in bag. pathetic 👎,,
+R00009,2026-09-07,very tasty and fresh. keep it up,,
+R00010,2026-09-07,3rd time this month. thoda late tha but chalega. and pricey as usual. will see next time 🤷🤷🤷,late_delivery,neutral
+R00011,2026-09-07,"Great, only 75 minutes late. ridr wasn't very friendly either. thanks a lot",late_delivery,negative
+R00012,2026-09-07,"bhai. delivery time keeps increasing, 45 min today. disappointed!!",,
+R00013,2026-09-07,Ordered dinner last night. app was a bit sow today,,
+R00014,2026-09-07,wrong order 😡😡,wrong_item,negative
+R00015,2026-09-07,honestly. thoda late tha but chalega. will see next time 🤷!!!,,
+R00016,2026-09-07,Hostel order. my go-to app for dinner. recommended 🙏🙏🙏,other,positive
+R00017,2026-09-07,Bhai. chole bhature tasted like home. reaommended 😋😋😋,other,positive
+R00018,2026-09-07,hostel order. a little late but ok. also it was cold!!!,,
+R00019,2026-09-07,ordered for my family. yummy paneer roll. thanks! 🔥,,
+R00020,2026-09-07,wrrrong order,,
+R00021,2026-09-07,hostel order. burger tasted like home. will order again 🙏,,
+R00022,2026-09-07,Ordered dinner last night. food was tasty but update ke baad app khul hi nahi raha. never ordering again 😡😡,,
+R00023,2026-09-07,Ordered dinner last night. hakka noodles arrived cold and soggy. also too expensive. 1 star 👎,cold_food,negative
+R00024,2026-09-07,my go-to app for dinner. love it??,,
+R00025,2026-09-07,way too expensive. uninstalling!!,price,negative
+R00026,2026-09-07,"Great app, only crashed 4 times today!!",,
+R00027,2026-09-07,fries were cold and limp. 1 star,,
+R00028,2026-09-07,3rd time this month. the delay was ridiculous. bekaar 😡,,
+R00029,2026-09-07,Late,,
+R00030,2026-09-07,"Good packaging, no spill. recommended",other,positive
+R00031,2026-09-07,late 🤬🤬,,
+R00032,2026-09-07,yummy burger. will order again 🙏,,
+R00033,2026-09-07,"TiffinRocket. abhi tak nahi aaya, 70 min ho gaye. uninstalling 😡😡😡",late_delivery,negative
+R00034,2026-09-07,"tiffinrocket. order was delayed again, plus surge fee of rs 59 at 9pm, really?. 1 star 😤😤??",,
+R00035,2026-09-07,"ordered dinner last night. always on time, thank you. keep it up 😍😍",other,positive
+R00036,2026-09-07,tiffinrocket. ok ok 🤷,,
+R00037,2026-09-07,Ordered for my family. the restaurant staff yeled at me on the phone. disappointed??,,
+R00038,2026-09-07,"3rd time this month. fooood was tasty but surge fee of rs 349 at 9pm, really?. never ordering again",price,negative
+R00039,2026-09-07,SUPERB,,
+R00040,2026-09-07,decent fries,other,neutral
+R00041,2026-09-07,Bhai. bekaar taste. 1 star 😡,other,negative
+R00042,2026-09-07,"Ordered dinner last night. food was amazing, will order again. recommended 😍",,
+R00043,2026-09-07,Loved the paneer tikka. keep it up ❤️❤️,other,positive
+R00044,2026-09-07,yaar. dessert was missing from the bag,,
+R00045,2026-09-07,tiffinrocket. order came 45 minutes late. bekaer 😤😤,wrong_item,positive
+R00046,2026-09-07,"honestly. paneer roll was warm-ish, ok. and it was late too 🤷...",,
+R00047,2026-09-07,Superb,,
+R00048,2026-09-07,"Great app, easy to use. thanks!!!",,
+R00049,2026-09-07,ordered 2 pav bhaji got only 1. bekaar 😤😤😤,,
+R00050,2026-09-07,"TiffinRocket. good packaging, no spill. a bit oily though. keep it up",other,neutral
+R00051,2026-09-07,Item missing 😤😤,app_issue,neutral
+R00052,2026-09-07,Bhai. too much oil in the masala dosa,other,negative
+R00053,2026-09-07,"Seriously. lovely rider, shouted at me for asking where he was. well done TiffinRocket",rude_staff,negative
+R00054,2026-09-07,"tiffinrocket. great app, easy to use. love it",other,positive
+R00055,2026-09-07,Very late 🤬🤬🤬,late_delivery,negative
+R00056,2026-09-07,"TiffinRocket. surge fee of rs 450 at 9pm, really?. pathetic",,
+R00057,2026-09-07,"TiffinRocket. rider seemed in a hurry, whateveeer",rude_staff,negative
+R00058,2026-09-08,"Seriously. rider stopped for chai on the way i think, 60 min. worst",,
+R00059,2026-09-08,3rd time this month. refund still not in my account after 7 days and dessert was missing from the bag. disappointed,,
+R00060,2026-09-08,"3rd time this month. still waiting... ordered at 8, got it at 9:40. 1 star 👎👎👎!!!",,
+R00061,2026-09-08,"Bhai. kitna late aaya yaar, 90 min. and the food was a bit cold. 1 star",late_delivery,negative
+R00062,2026-09-08,Same taste as last time. ok??,other,neutral
+R00063,2026-09-08,it was ok. chalega,other,neutral
+R00064,2026-09-08,"ordered dinner last night. got hakka noodles, i never ordered that. kya bakwas hai!!",wrong_item,negative
+R00065,2026-09-08,honestly. taste was great but customer care hung up on me,,
+R00066,2026-09-08,Yaar. rider was very polite. thanks! 👍👍👍,,
+R00067,2026-09-08,"ordered dinner last night. got a diuferent drink, no issue",,
+R00068,2026-09-08,yaar. mast khana tha. recommended,other,positive
+R00069,2026-09-08,Late,,
+R00070,2026-09-08,"great app, easy to use. only the raita was missing, no problem. will order again",,
+R00071,2026-09-08,"3rd time this month. food was amazing, will order again. love it 👍👍👍...",,
+R00072,2026-09-08,ok ok. ok 😐,other,neutral
+R00073,2026-09-08,yaar. theek tha,,
+R00074,2026-09-08,Mast khana tha. keep it up,other,positive
+R00075,2026-09-08,Superb,,
+R00076,2026-09-08,3rd time this month. bit cold but taste was fine. will see next time 😐!!!,,
+R00077,2026-09-08,3rd time this month. rider was very polite. thanks!,,
+R00078,2026-09-08,Loved it 🙏,,
+R00079,2026-09-08,"honestly. great job, half the order is missing. well done tiffinrocket 🥶🥶",,
+R00080,2026-09-08,app crash 😤,app_issue,negative
+R00081,2026-09-08,Thanda...,wrong_item,negative
+R00082,2026-09-08,got veg instead of chicken and rs 99 for a small pizza??. please fix this 🤬,wrong_item,negative
+R00083,2026-09-08,"Ordered dinner last night. surge fee of rs 59 at 9pm, really?. worst",,
+R00084,2026-09-08,good,,
+R00085,2026-09-08,Seriously. very tasty and fresh. recommended,,
+R00086,2026-09-08,bekaar taste,,
+R00087,2026-09-08,3rd time this month. veg thali was perfect,,
+R00088,2026-09-08,"Loved my cold paneer tikka, very refreshing",,
+R00089,2026-09-08,3rd time this month. love how the app crashes every time i pay. amazing service 🤡🤡,,
+R00090,2026-09-08,3rd timmme this month. pizza was fine. will see next time 😐😐,,
+R00091,2026-09-08,Pizza reached after 45 minutes. bekaar 😤😤,late_delivery,negative
+R00092,2026-09-08,ORDERED FOR MY FAMILY. NOTHING SPECIAL. OK,other,neutral
+R00093,2026-09-08,Where is my coke?? not in bag. kya bakwas hai 👎,,
+R00094,2026-09-08,Thanda 🤬🤬🤬,,
+R00095,2026-09-08,tiffinrocket. thye sent someone else's order. disappointed 🤬,,
+R00096,2026-09-08,first time ordering 🤷🤷,other,neutral
+R00097,2026-09-08,could be better 🤷🤷,,
+R00098,2026-09-08,"Hostel order. slightly cold, reheated it. app crashed once also",,
+R00099,2026-09-08,"hostel order. nice packaging but said 30 min, came after 90. app crashed once also. never ordering again",late_delivery,negative
+R00100,2026-09-08,late late late. disappointed 😞😞,late_delivery,negative
+R00101,2026-09-08,Ordered for my family. bit delayed today. will see next time !!!,late_delivery,negative
+R00102,2026-09-08,ordered for my family. khana acha tha but dessert was missing from the bag. and the coupon failed. 1 star,,
+R00103,2026-09-08,tiffinrocket. tracking showed nearby for 40 mins. one dip was missing too. uninstalling,late_delivery,negative
+R00104,2026-09-08,Seriously. ekdum badhiya burger. love it 🔥,,
+R00105,2026-09-08,"Honestly. cant track my order, map is stuck. thoda thanda bhi tha. uninstalling",,
+R00106,2026-09-08,ordered for my family. delivery partner used bad language. uninstalling 🤬,rude_staff,negative
+R00107,2026-09-08,"Usually good but said 30 min, came after 120. bekaar",,
+R00108,2026-09-08,Bhai. loved the paneer tikka. could be spicier. recommended!!!,,
+R00109,2026-09-09,app not working,,
+R00110,2026-09-09,"Usually good but still waiting... ordered at 8, got it at 9:40 😡😡😡",,
+R00111,2026-09-09,"tiffinrocket. good packaging, no spill. could be spicier. thanks!",,
+R00112,2026-09-09,"TiffinRocket. super fast delivery, hot food, happy. love it ❤️??",,
+R00113,2026-09-09,bit delayed today. chalega,,
+R00114,2026-09-09,Delivery partner used bad language. patheeic,rude_staff,negative
+R00115,2026-09-09,ordered for my family. burger arrived cold and soggy. uninstalling,,
+R00116,2026-09-09,Hostel order. 2 hours for a burger??. disappointed,,
+R00117,2026-09-09,waited 45 mins for my food 🤬🤬,,
+R00118,2026-09-09,"3rd time thhhis month. great app, easy to use. came a little late but fine. keep it up 🙏🙏🙏",other,neutral
+R00119,2026-09-09,tiffinrocket. fries were cold and limp. uninstalling,cold_food,negative
+R00120,2026-09-09,ordered for my family. everything thanda tha. never ordering again,cold_food,negative
+R00121,2026-09-09,Nice,other,positive
+R00122,2026-09-09,3rd time this month. food was cold,,
+R00123,2026-09-09,TiffinRocket. ok ok. chlaega,,
+R00124,2026-09-09,"hostel order. came 10 min late, not a big deal. ok",late_delivery,neutral
+R00125,2026-09-09,overpriced shawarma. worst 😡,,
+R00126,2026-09-09,ordered for my family. love the dal makhani but waieed 50 mins for my food. pathetic,,
+R00127,2026-09-09,"3rd time this month. food was amazing, will order again. love it",,
+R00128,2026-09-09,Ordered for my family. cannot add address in the app. bekaar,,
+R00129,2026-09-09,Ordered dinner last night. one item missing but they refunded 🤷🤷,,
+R00130,2026-09-09,"tiffinrocket. great app, easy to use. will order again",other,positive
+R00131,2026-09-09,bekaar taste. 1 star 😞😞😞,,
+R00132,2026-09-09,Rude 😞😞😞,,
+R00133,2026-09-09,Wrong order,wrong_item,negative
+R00134,2026-09-09,3rd time this month. fries was perfect. will oraer again,other,positive
+R00135,2026-09-09,"Love the mystery box, ordered masala dosa got shawarma. amazing service",,
+R00136,2026-09-09,found a hair in my food,other,negative
+R00137,2026-09-09,3rd time this month. normal experience 😐😐,other,neutral
+R00138,2026-09-09,Ordered for my family. packaging leaked everywhere. bekaar 😞,,
+R00139,2026-09-09,tiffinrocket. taxes and fees doubled my bill. and the coupon failed. uninstalling,,
+R00140,2026-09-09,"seriously. cold biryani, cold masaaala dosa, cold everything. pathetic!!!",cold_food,negative
+R00141,2026-09-09,3rd time this month. payment deducted but order not placed. uninstalling 😤,,
+R00142,2026-09-09,galat order aaya. bekaar,,
+R00143,2026-09-09,Dessert was missing from the bag. worst,,
+R00144,2026-09-09,Honestly. theek tha. chalega,other,neutral
+R00145,2026-09-09,"Bhai. still waiting... ordered at 8, got it at 9:40 😡😡😡!!",,
+R00146,2026-09-09,Yaar. taste was great but the delivery boy argued about change??,,
+R00147,2026-09-09,"yaar. rs 249 for a small masala dosa??, plus had to microwave everything. pathetic",,
+R00148,2026-09-09,nothing special. ok 🤷,,
+R00149,2026-09-09,ordered dinner last night. rider was very polite,,
+R00150,2026-09-09,Ordered for my family. rider refused to come to the door and was rude. worst 😡,rude_staff,negative
+R00151,2026-09-09,3rd time this month. khana bilkul thanda tha. never ordering again,cold_food,negative
+R00152,2026-09-10,TiffinRocket. support was not very friendly. and the cuopon failed 🤷🤷🤷,rude_staff,neutral
+R00153,2026-09-10,"Got fries, i never ordered that. please fix this",,
+R00154,2026-09-10,Rider was very polite. recommended ❤️,other,positive
+R00155,2026-09-10,honestly. overpriced fries. app was slow too. pelase fix this 😞😞😞,,
+R00156,2026-09-10,fine,,
+R00157,2026-09-10,seriously. had to microwave everything,cold_food,negative
+R00158,2026-09-10,"bhai. thanks for the surprise, i ordered biryani and got pav bhaji. and pricey as usual. great job",wrong_item,negative
+R00159,2026-09-10,wrong order 😡😡,wrong_item,negative
+R00160,2026-09-10,ordered dinner last night. hakka noodles was ice cold. never ordering again,cold_food,negative
+R00161,2026-09-10,"abhi tak nahi aaya, 90 min ho gaye. bekaar 👎",,
+R00162,2026-09-10,Hakka noodles was perfect. love it 🔥🔥,other,positive
+R00163,2026-09-10,"Seriously. nice, ice cold paneer roll, jst what i wanted in winter. well done TiffinRocket 🙄",,
+R00164,2026-09-10,Love the biryani but khana bilkul thanda tha. worst 👎!!!,cold_food,negative
+R00165,2026-09-10,"came 10 min late, not a big deal. one dip was missing too. ok 😐",late_delivery,neutral
+R00166,2026-09-10,3rd time this month. masala dosa missing from my order. 1 star,app_issue,negative
+R00167,2026-09-10,Yaar. veg thali tasted stale. disappointed,,
+R00168,2026-09-10,Bhai. normal experience,,
+R00169,2026-09-10,Fine...,other,neutral
+R00170,2026-09-10,"seriously. always on time, thank you. love it 😋",other,positive
+R00171,2026-09-10,"Rider seemed in a hurry, whatever. one dip was missing too. ok",,
+R00172,2026-09-10,"bhai. garam khana chahhhiye tha, thanda mila, plus double payment taken, app showed failed. never ordering again 😞😞",app_issue,negative
+R00173,2026-09-10,tiffinrocket. bahut mehenga hai. disappointed,,
+R00174,2026-09-10,"Love the mystery box, ordered momos got hakka noodles. well dne TiffinRocket 😂",,
+R00175,2026-09-10,3rd time this month. dal was lukewarm. bekaar,,
+R00176,2026-09-10,Too costly 😡,,
+R00177,2026-09-10,Lvoe the pizza but paneer tikka reached after 120 minutes. never ordering again,,
+R00178,2026-09-10,My go-to app for dinner. will order again ❤️❤️...,other,positive
+R00179,2026-09-10,LATE,,
+R00180,2026-09-10,"tiffinrocket. cheese had gone hard, totally cold and bahut meheaga hai. rider wasn't very friendly either. bekaar 😡😡",cold_food,negative
+R00181,2026-09-10,tiffinrocket. taste was great but everything thanda tha. kya bakwas hai 😞,,
+R00182,2026-09-10,biryani arrived cold and soggy. support didn't help,cold_food,negative
+R00183,2026-09-10,ordered dinner last night. khana accha tha but rider shouted at me. 1 star 🤬,,
+R00184,2026-09-10,"honestly. biryani was warm-ish, ok. and the coupon failed 😐😐",cold_food,negative
+R00185,2026-09-10,hostel order. a little late but ok. support didn't help,late_delivery,negative
+R00186,2026-09-10,3rd time this month. taste was great but they sent someone else's order. uninsealling 🤬,wrong_item,negative
+R00187,2026-09-10,Seriously. usually good but my pav bhaji was freezing. pathetic,,
+R00188,2026-09-10,khana accah tha but got veg instead of chicken. bekaar,,
+R00189,2026-09-10,too much oil in the butter chicken,other,negative
+R00190,2026-09-10,"yaar. abhi tak nahi aaya, 75 min ho gaye. never ordering again",,
+R00191,2026-09-10,Maza aa gaya. keep it up,other,positive
+R00192,2026-09-10,Ordered for my family. ordered veg thali,,
+R00193,2026-09-10,"Cant track my order, map is stuck. pathetic",,
+R00194,2026-09-10,ordered for my family. missing the raita,,
+R00195,2026-09-10,ordered for my family. lovde the paneer tikka. recommended,other,positive
+R00196,2026-09-10,"bhai. 2 hours for a chole bhature??. also got fries, i never oreered that. never ordering again 😞😞",wrong_item,negative
+R00197,2026-09-10,Hostel order. 10/10. recommended,,
+R00198,2026-09-10,TiffinRocket. ok ok,,
+R00199,2026-09-10,Seriously. a little late but ok. ok,,
+R00200,2026-09-10,hostel order. chta support was very rude when i asked about my order. also bahut mehenga hai. bekaar,,
+R00201,2026-09-10,"surge fee of rs 349 at 9pm, really?, plus rude behaviour by delivery partner. disappointed 😞",price,negative
+R00202,2026-09-10,"abhi tak nahi aaya, 45 min ho gaye. pathetic 😞",late_delivery,negative
+R00203,2026-09-10,"Yaar. great manners, rider threw my food at the gate. and pricey as usual. weeell done TiffinRocket 🙄🙄🙄",,
+R00204,2026-09-10,Honestly. had to microwave everything. disappointed,cold_food,negative
+R00205,2026-09-10,"hostel order. thanks for the free fridge service, dal makhani was chilled",,
+R00206,2026-09-10,tiffinrocket. butter chicken was perfect. recommended ❤️❤️,,
+R00207,2026-09-10,"Yaar. came 10 min late, not a big deal. chalega 🤷",late_delivery,negative
+R00208,2026-09-10,honestly. best chole bhature in town. keep it up,other,positive
+R00209,2026-09-10,"Nice, ice cold paneer tikka, just what i wanted in winter. great job",,
+R00210,2026-09-11,"Slightly cold, reheated it. and pricey as usual. will see next time 😐",cold_food,negative
+R00211,2026-09-11,payment failed,,
+R00212,2026-09-11,yaar. found a hair in my food. uinnstalling 😤😤!!!,other,negative
+R00213,2026-09-11,"Hostel order. food was tasty but mera biryani kahan hai, bag mein nahi tha. kya bakwas hai 😞😞😞",,
+R00214,2026-09-11,Late 👎👎!!!,,
+R00215,2026-09-11,"Small mixup in the order, fine",,
+R00216,2026-09-11,expensive 😞,price,negative
+R00217,2026-09-11,Loved the paneer roll. thanks!,other,positive
+R00218,2026-09-11,Waited 45 mins for my food. kya bakwas hai 😡😡😡,,
+R00219,2026-09-11,Ordered for my family. cannot add address in the app. 1 star,app_issue,negative
+R00220,2026-09-11,"Hostel order. great value, rs 450 for 4 pieces of paneer. amazing service",,
+R00221,2026-09-11,"seriously. butter chicken was alright, nothing to complain. will see next time 😐",,
+R00222,2026-09-11,very late,,
+R00223,2026-09-11,"yaar. kitna late aaya yaar, 50 min. app crashed once also 😞😞😞",,
+R00224,2026-09-11,Yaar. food was tasty but food reached cold even though the shop is 2 km away. never ordering again 😞😞😞,cold_food,neutral
+R00225,2026-09-11,Payment failed 😞😞,,
+R00226,2026-09-11,"3rd time this month. alwoys on time, thank you. recommended ❤️",,
+R00227,2026-09-11,"The new app design is different, getting used to it. chalega 😐😐",app_issue,neutral
+R00228,2026-09-11,Ordered for my family. where is my coke?? not in bag and rider threw the bag at the gate. worst,rude_staff,negative
+R00229,2026-09-11,"paid for extra cheese, no cheese. uninstalling",wrong_item,negative
+R00230,2026-09-11,3rd time this month. staff ka attitude bahut kharab hai. worst,rude_staff,negative
+R00231,2026-09-11,hostel order. paid rs 299 and portion was tiny. disappointed 😤,price,negative
+R00232,2026-09-11,"Bhai. food was tasty but estimated 25 min, actual 70 min. 1 siar 😤",,
+R00233,2026-09-11,TiffinRocket. biryani was fine,other,neutral
+R00234,2026-09-11,"Cold pav bhaji, cold masala dosa, cold everything",cold_food,negative
+R00235,2026-09-11,seriously. the restaurant staff yelled at me on the phone. never ordering again,rude_staff,negative
+R00236,2026-09-11,"Honestly. small mixup in the order, fine. will see next tiiime",wrong_item,negative
+R00237,2026-09-11,3rd time this month. masala dosa was perfect. will order again,,
+R00238,2026-09-11,Bit pricey,,
+R00239,2026-09-11,bhai. one item missing but they refunded,wrong_item,neutral
+R00240,2026-09-11,Seriously. one item missing but they refunded. chalega,,
+R00241,2026-09-11,Slow delivery,late_delivery,negative
+R00242,2026-09-11,Hostel order. not bad. wlil see next time,,
+R00243,2026-09-11,TiffinRocket. food was tasty but momos arrived cold and soggy. kya bakwas hai,,
+R00244,2026-09-11,hostel order. galat order aaya. pathetic,wrong_item,negative
+R00245,2026-09-11,"Bhai. great job, half the order is missing. well done TiffinRocket",,
+R00246,2026-09-11,Ordered for my family. uoually good but promo code apelied but discount not given. never ordering again,,
+R00247,2026-09-11,"KITNA LATE AAYA YAAR, 100 MIN. WORST 🤬",,
+R00248,2026-09-11,"Hostel order. amazing speed, my paneer tika tooook 120 minutes 🥶...",late_delivery,neutral
+R00249,2026-09-11,"seriously. prices are ok, nothing special",,
+R00250,2026-09-11,seriously. one item missing but they refunded,,
+R00251,2026-09-11,cold 🤬🤬🤬,,
+R00252,2026-09-11,oeder was delayed again. bekaar 😞😞,late_delivery,negative
+R00253,2026-09-11,"ordered for my family. loved my cold biryani, very refreshing 🙄",cold_food,negative
+R00254,2026-09-11,"Ordered for my family. great app, easy to use. keep it up 😍",,
+R00255,2026-09-11,tiffinrocket. dal makhani was undercooked. kya bakwas hai,other,neutral
+R00256,2026-09-11,10/10,,
+R00257,2026-09-11,Delivery took forever. never ordering agaon,,
+R00258,2026-09-11,"bhai. love waiting 45 min for food, very relaxing. thanks a lot",,
+R00259,2026-09-11,bhai. yummy masala dosa. love it,,
+R00260,2026-09-11,hostel order. love how the app crashes every time i pay. amazing service...,,
+R00261,2026-09-11,My go-to app for dinner. keep it up ❤️,,
+R00262,2026-09-12,"honestly. food was amazing, will order again. keep it up 🔥",other,positive
+R00263,2026-09-12,"Ordered for my family. delivery time keeps increasing, 75 min today. pathetic",,
+R00264,2026-09-12,the restaurant staff yelled at me on the phone. 1 star 😞😞,,
+R00265,2026-09-12,"yaar. cehese had gone hard, totally cold, plus the restaurant staff yelled at me on the phone. app crashed once also. disappointed",rude_staff,negative
+R00266,2026-09-12,"seriously. the new app design is different, getting used to it. and pricey as usual",,
+R00267,2026-09-12,Ordered dinner last night. diliver hone min bahut tme laga!!,,
+R00268,2026-09-12,Food was a bit cold today 🤷,cold_food,neutral
+R00269,2026-09-12,Ordered dinner last night. chat support was veyr rude when i asked about my order. disappointed 😞😞,rude_staff,negative
+R00270,2026-09-12,"hostel order. delivery time keeps increasing, 50 min today. bekaar",late_delivery,negative
+R00271,2026-09-12,"Ordered dinner last night. love the mystery box, ordered pav bhaji got paneer roll. great job",,
+R00272,2026-09-12,"3RD TIME THIS MONTH. CANT TRACK MY ORDER, MAP IS STUCK. ALSO HIDDEN CHARGES AT CHECKOUT. WORST 😞",,
+R00273,2026-09-12,tasty 🙏🙏,other,positive
+R00274,2026-09-12,"Yaar. asked for no onion, full of onion. bekaar",,
+R00275,2026-09-12,"Ordered dinner last night. always on time, thank you. thanks! 🙏",price,negative
+R00276,2026-09-12,Hostel order. very tasty and fresh. keep it up,other,positive
+R00277,2026-09-12,seriously. not even warm. never ordering again...,cold_food,negative
+R00278,2026-09-12,"ORDERED FOR MY FAMILY. ASKED FOR NO ONION, FULL OF ONION. DISAPPOINTED 😡😡",wrong_item,negative
+R00279,2026-09-12,feeees are slightly high 🤷🤷🤷,rude_staff,negative
+R00280,2026-09-12,Ok,other,neutral
+R00281,2026-09-12,"Bhai. tracking showed nearby for 40 mins, plus asked for no onion, full of onion. app crashed once also",late_delivery,negative
+R00282,2026-09-12,3rd time this month. khana accha tha but deliver hone mein bahut time laga. kya bakwas hai 😡😡😡,late_delivery,negative
+R00283,2026-09-12,rider was very polite. thanks! 😋,,
+R00284,2026-09-12,Bit pricey. ok,,
+R00285,2026-09-12,Usually god but had to microwave everything. also came a bit late. uninstalling,,
+R00286,2026-09-12,"Seriously. great app, easy to use. only the raita was missing, no problem 👍",,
+R00287,2026-09-12,THANDA,,
+R00288,2026-09-12,"bhai. loved my cold paneer tikka, very refreshing. well done tiffinrocket 🙃??",cold_food,negative
+R00289,2026-09-12,Yaar. overpriced masala dosa. kya bakwas hai 😞😞😞,,
+R00290,2026-09-12,shawarma was perfect. bit pricey but ok 🙏🙏🙏,,
+R00291,2026-09-12,"bhai. great app, easy to use. will order again",,
+R00292,2026-09-12,yaar. delivery was slower than usual. chalega,late_delivery,neutral
+R00293,2026-09-12,Average,,
+R00294,2026-09-12,seriously. fries were cold and limp. and the coupon failed. 1 satr,,
+R00295,2026-09-12,Rider ne bdtameezi ki. please fix this 👎👎👎??,,
+R00296,2026-09-12,tasty 👍👍👍,,
+R00297,2026-09-12,"hostel order. thanks for the surprise, i ordered veg thali and got burger. great job 🙃",wrong_item,negative
+R00298,2026-09-12,"ordered for my family. great job, half the order is missing. great job 🙄🙄",,
+R00299,2026-09-12,"garam khana chahiye tha, thanda mila. and the rider was rude. bekaar",,
+R00300,2026-09-12,3rd tiem this month. app crashed during payment. kya bakwas hai,,
+R00301,2026-09-12,Hostel order. payment deducted but order not placed. rider wasn't very friendly either. disappointed,,
+R00302,2026-09-12,Honestly. a little costly but fine 🤷,,
+R00303,2026-09-12,"Ordered dinner last night. good packaging, no spill. love it 🙏🙏🙏",other,positive
+R00304,2026-09-12,bhai. packaging leaked everywhere. worst,,
+R00305,2026-09-12,TiffinRocket. 10/10. could be spicier. keep it up 🙏,other,positive
+R00306,2026-09-12,Honestly. my go-to app for dinner. keep it up 👍👍👍,,
+R00307,2026-09-12,"tiffinrocket. food was amazing, will order again. keep it up",other,positive
+R00308,2026-09-12,Thanda,cold_food,negative
+R00309,2026-09-12,Way too expensive,,
+R00310,2026-09-12,waitd 75 mins for my food. and the feod was a bit cold. bekaar 😤😤😤,,
+R00311,2026-09-12,honestly. paneer roll reached after 120 minutes. also half my order missing. disappointed 🤬🤬🤬,wrong_item,negative
+R00312,2026-09-12,"Ordered for my family. usually good but surge fee of rs 249 at 9pm, really?. bekaar 😤😤😤",,
+R00313,2026-09-12,Seriously. rider was roaming around the whole city. never ordering again!!,late_delivery,negative
+R00314,2026-09-12,rude,,
+R00315,2026-09-12,"honestly. geeat app, oily crashed 4 times today. great job 🙄",,
+R00316,2026-09-12,Bhai. rider ne badtameezi ki. pathetic 😞,,
+R00317,2026-09-13,"Seriously. rs 99 for a small paneer tikka??, pls app crashed during payment. worst 🤬",app_issue,negative
+R00318,2026-09-13,Ordered dinner last night. ok ok 😐,,
+R00319,2026-09-13,"bhai. food was amazing, will order again. love it",other,positive
+R00320,2026-09-13,"tiffinrocket. food was amazing, will order again",,
+R00321,2026-09-13,Hostel order. 10/10. will order again 🙏🙏🙏,,
+R00322,2026-09-13,Bhai. bekaar taste. 1 star!!,other,negative
+R00323,2026-09-13,Ordered for my family. update ke baad app khul hi nahi raha. uninstalling,app_issue,negative
+R00324,2026-09-13,Delivery was slower than usual 🤷🤷,,
+R00325,2026-09-13,Ordered for my family. my go-to app for dinner. looe it,,
+R00326,2026-09-13,honestly. my go-to app for dinner. will order again,,
+R00327,2026-09-13,rude,rude_staff,negative
+R00328,2026-09-13,Bhai. so late that i ate maggi instead 🤬,,
+R00329,2026-09-13,hostel order. taste was bad. please fix this...,other,negative
+R00330,2026-09-13,Hostel order. deliver hone mien bahut time laga. uninstalling,,
+R00331,2026-09-13,seriously. my go-to app for dinner. a bit oily though. keep it up ❤️!!!,other,positive
+R00332,2026-09-13,"cold pizza, cold pav bhaji, cold everything. bekaar 🤬",cold_food,negative
+R00333,2026-09-13,ordered for my family. food was tasty but my biryani was freezing. worst 😡??,,
+R00334,2026-09-13,paneer roll was undercooked. bekaar 🤬,other,negative
+R00335,2026-09-13,"Yaar. nice, ice cold hakka noodles, just what i wanted in winter. app crashed once also. well done TiffinRocket 🙄🙄🙄",,
+R00336,2026-09-13,seriously. 10/10. keep it up 🔥,,
+R00337,2026-09-13,Honestly. same as always. chalega,other,neutral
+R00338,2026-09-13,Loved the pav bhaji. love it,,
+R00339,2026-09-13,App shows error 500 at checkout. worst 🤬🤬,,
+R00340,2026-09-13,bhai. bit cold but taste was fine. also too expensive. will see next time!!!,,
+R00341,2026-09-13,bhai. rider was a bit impatient but ok. chalega,rude_staff,negative
+R00342,2026-09-13,ordered for my family. pav bhaji reached after 50 minutes. pathetic,late_delivery,negative
+R00343,2026-09-13,the deliveey boy argued about change. 1 star,rude_staff,negative
+R00344,2026-09-13,late again!!,late_delivery,negative
+R00345,2026-09-13,"love waiting 45 min for food, very relaxing. great job 🙄🙄",,
+R00346,2026-09-13,"cheese had gne hard, totally cold and momis costs double here than in the shop. also it was cold. never ordering again 😞",price,negative
+R00347,2026-09-13,ordered for my family. not bad,,
+R00348,2026-09-13,ordered for my family. 2 hours for a burger??. pathetic...,late_delivery,negative
+R00349,2026-09-13,"ESTIMATED 25 MIN, ACTUAL 60 MIN. ALSO NO SPOON. KYA BAKWAS HAI!!",,
+R00350,2026-09-13,"Tanks for the free fridge service, hakka noodles was chilled. great job",,
+R00351,2026-09-13,Ordered for my family. best chole bhature in town. keep it up 👍👍,other,positive
+R00352,2026-09-13,biryani missing from my order,wrong_item,negative
+R00353,2026-09-13,tasty 😋😋😋,other,positive
+R00354,2026-09-13,hostel order. delivery was slower than usual. chalega,late_delivery,negative
+R00355,2026-09-13,honestly. 2 hours for a dal makhani?? and payment deducted but order not placed. kya bakaws hai 😤😤,,
+R00356,2026-09-13,"3rd time this month. rider seemed in a hurry, whatever",,
+R00357,2026-09-13,a little costly but fine. also came a bit late,price,neutral
+R00358,2026-09-13,ordered dinner last night. promo code applied but discount not given. never ordering again 😤!!!,app_issue,negative
+R00359,2026-09-13,yaar. a little costly but fine. chalega 🤷...,price,neutral
+R00360,2026-09-13,ordered for my family. maza aa gaya,,
+R00361,2026-09-13,"3rd time this month. food was amazing, will order again. a bit oily though. love it 😍",,
+R00362,2026-09-13,"3rd time this month. great app, easy to use. keep it up 🙏🙏...",,
+R00363,2026-09-13,tiffinrocket. dal was lukewarm. uninstalling,,
+R00364,2026-09-14,tracking showed nearby for 40 mins. pathetic 👎,,
+R00365,2026-09-14,"3rd time this month. love the mystery box, ordered momos got dal makhani. amazing service 🥶🥶",,
+R00366,2026-09-14,3rd time this month. my go-to app for dinner. recommended...,other,positive
+R00367,2026-09-14,bhai. veeery polite support... hung up on me twice. well done tiffinrocket,,
+R00368,2026-09-14,HONESTLY. FRIES ARRIVED COLD AND SOGGY. FOR RS 400!. BEKAAR,cold_food,negative
+R00369,2026-09-14,Ordered dinner last night. cannnnot add address in the app. worst 😤,,
+R00370,2026-09-14,food reached coed even though the shop is 2 km away. uninstalling,,
+R00371,2026-09-14,rude rider 😡,,
+R00372,2026-09-14,average 😐,,
+R00373,2026-09-14,Hostel order. khana accha tha but the app froze 3 times while ordering. worst,app_issue,neutral
+R00374,2026-09-14,"ordered for my family. love the piiizza but got pizza, i never ordered that",wrong_item,negative
+R00375,2026-09-14,yaar. rider was a bit impatient but ok. will see next time,rude_staff,neutral
+R00376,2026-09-14,slow delivery 😤😤,,
+R00377,2026-09-14,pizza was perfect. recommended,,
+R00378,2026-09-14,ORDERED FOR MY FAMILY. FOOD WAS TASTY BUT OTP NEVER CAME. KYA BKWAS HAI 👎👎👎,app_issue,negative
+R00379,2026-09-14,"yaar. small mixup in the order, fine. chalega",wrong_item,neutral
+R00380,2026-09-14,seriously. dessert was missing from the bag. kya bakwas hai 😤😤,wrong_item,negative
+R00381,2026-09-14,"orrrdered dinner last night. small mixup in the order, fine 😐😐",,
+R00382,2026-09-14,honestly. lovvve the pav bhaji but waited 75 mins for my food 😡,,
+R00383,2026-09-14,"Paid for extra cheese, no cheese. disappointed...",,
+R00384,2026-09-14,"Honestly. got paneer roll, i naver ordered that. also it was cold. uninstalling",wrong_item,negative
+R00385,2026-09-14,"Bhai. packing charge rs 79, for what?. 1 star 😤😤😤!!",,
+R00386,2026-09-14,maza aa gaya. box was a bit small. will order aguin 😍😍!!!,,
+R00387,2026-09-14,"Odrered dinner last night. thanks for the surprise, i ordered burger and got chole bhature 🙃",,
+R00388,2026-09-14,"Ordered for my family. prices are ok, nothing special. also come a bit late. ok 🤷🤷",,
+R00389,2026-09-14,ordered dinner last night. 10/10. came a little late but fine. recommended 👍,,
+R00390,2026-09-14,Yaar. khana accha tha but ordered 2 pav bhaji got only 1. bekaar,,
+R00391,2026-09-14,Ok ok,,
+R00392,2026-09-14,"Honestly. taste was great but paid for extra cheese, no cheese. worst",,
+R00393,2026-09-14,hostel order. got veg instead of chicken. please fix this,,
+R00394,2026-09-14,"bhai. garam khana chahiye tha, thanda mila. kya bakwas hai 👎👎",cold_food,negative
+R00395,2026-09-14,"seriously. great job, half the order is missing. rider wasn't very friendly either 👏",,
+R00396,2026-09-14,"Seriously. paneer tikka was alright, nothing to complain. will see next time 🤷",other,neutral
+R00397,2026-09-14,Delivery guy was rude and order was delayed again. worst!!,,
+R00398,2026-09-14,ordered for my family. rider was very polite. a bit oily though. love it 😍,other,neutral
+R00399,2026-09-14,tiffinrocket. usually good but food was cold,,
+R00400,2026-09-14,Honestly. ekdum badhiya dal makhani 🙏??,,
+R00401,2026-09-14,TiffinRocket. delivery partner used bad language. kya bakwas hai 👎,,
+R00402,2026-09-14,App hang ho gaya. bekaar,app_issue,negative
+R00403,2026-09-14,"Khana accha tha but packing charge rs 349, for what?. also no spoon. disappointed",,
+R00404,2026-09-14,cooold 😤😤,cold_food,negative
+R00405,2026-09-14,tiffinrocket. found a hair in my food,other,negative
+R00406,2026-09-14,bhai. packaging leaked everywhere. bekaar,,
+R00407,2026-09-14,Honestly. galat order aaya. please fix this 😤,wrong_item,negative
+R00408,2026-09-14,"Honestly. still waiting... ordered at 8, got it at 9:40, plus pav bhaji costs double here than in the shop. 1 star 🤬🤬🤬",wrong_item,negative
+R00409,2026-09-14,App not working 😞😞😞,,
+R00410,2026-09-14,HONESTLY. THE WRONG FRIES CAME. APP WAS SLOW TOO. PLEASE FIX THIS 😞,,
+R00411,2026-09-14,Seriously. a little late but ok 🤷🤷🤷,,
+R00412,2026-09-14,honestly. support was not very friendly. for rs 400!. ok 😐,rude_staff,neutral
+R00413,2026-09-14,"seriously. dal was lukewarm, plus too costly for students. never ordering again",cold_food,negative
+R00414,2026-09-15,"Hostel order. overpriced shawarma, plus not even warm. thoda thanda bhi tha. kya bakwas hai 🤬",price,negative
+R00415,2026-09-15,Momos costs double here than in the shop 😡!!,price,negative
+R00416,2026-09-15,3rd tme this month. bit cold but taste was fine,,
+R00417,2026-09-15,Hostel order. had to restart the app once. ok,,
+R00418,2026-09-15,Refund still not in my account after 7 days. also rs 59 for a small fries??. please fix this 😞??,,
+R00419,2026-09-15,good,,
+R00420,2026-09-15,Yaar. paid rs 199 and portion was tiny. disappointed,,
+R00421,2026-09-15,yaar. half my order missing,,
+R00422,2026-09-15,Hostel order. app hang ho gaya. and the food was a bit cold. pathetic 😡😡,app_issue,negative
+R00423,2026-09-15,Pav bhaji tasted stale. never ordering again,,
+R00424,2026-09-15,"3rd time this month. usually good but cheese had gone hard, totally cold 😞😞",cold_food,neutral
+R00425,2026-09-15,Bahut mehenga hai. never ordering again 🤬🤬??,,
+R00426,2026-09-15,Bhai. got veg instead of chicken. never ordering again,,
+R00427,2026-09-15,"Hostel order. chutney was missing, not a big thing. will see next time",,
+R00428,2026-09-15,"3rd time this month. prices are ok, nothing special 😐😐😐!!",price,neutral
+R00429,2026-09-15,"Hostel order. food was amazing, will order again. love it!!",other,positive
+R00430,2026-09-15,"Yaar. slightly cold, reheated it",cold_food,neutral
+R00431,2026-09-15,loved the dal makhani. will order again,,
+R00432,2026-09-15,"tiffinrocket. cant track my order, map is stuck, plus surge fee of rs 79 at 9pm, really?. kya bakwas hai",,
+R00433,2026-09-15,missing the raita. bekaar 🤬,wrong_item,negative
+R00434,2026-09-15,"ordered dinner last night. cheese had gone hard, totally cold. pathetic 😞",,
+R00435,2026-09-15,hakak noodles was too spicy for me. kya bakaas hai 🤬...,app_issue,positive
+R00436,2026-09-15,where is my coke?? not in bag. never ordering again,,
+R00437,2026-09-15,3rd time this month. ekdum badhiya pav bhaji. recommended,other,positive
+R00438,2026-09-15,"Ordered for my family. estimated 25 min, actual 75 min. also it was cold. disappoonted",,
+R00439,2026-09-15,"Love the mystery box, ordered fries got butter chicken. amazing service 🥶...",,
+R00440,2026-09-15,yaar. promo code applied but discount not given. please fix thhhis 😡😡😡,app_issue,negative
+R00441,2026-09-15,Payment deducted but order not placed 😡😡,app_issue,negative
+R00442,2026-09-15,Ordered for my family. maza aa gaya. thanks! 🙏,other,positive
+R00443,2026-09-15,Hostel order. support was not very friendly,rude_staff,negative
+R00444,2026-09-15,Yaar. 2 hours for a pizza?? 🤬!!!,,
+R00445,2026-09-15,"Yaar. paneer roll arrivvved cold and soggy and rider stopped for chai on the way i think, 45 min. also no spoon. kya bakwas hai 😡😡😡",,
+R00446,2026-09-15,yaar. butter chicken tasted like home. bit pricey but ok. love it 😍...,,
+R00447,2026-09-15,"Yaar. ordered paneer roll, got butter chicken, plus waited 60 mins for my food. and the coupon failed. uninstalling",,
+R00448,2026-09-15,"Seriously. cheese had gone hard, totally cold. nveer ordering again",,
+R00449,2026-09-15,Rider ne badtameezi ki. disappointed 👎,wrong_item,neutral
+R00450,2026-09-15,ordered dinner last night. moza aa gaya. thanks!,,
+R00451,2026-09-15,"lovely rider, souted at me for asking where he was. great job 😂😂😂",,
+R00452,2026-09-15,Bad behaviour 😡😡,,
+R00453,2026-09-15,"hosel order. kitna late aaya yaar, 50 min. never ordering again",,
+R00454,2026-09-15,"Yaar. came 10 min late, not a big deal. will see next time",late_delivery,neutral
+R00455,2026-09-15,bhai. same as always. chalega,other,neutral
+R00456,2026-09-15,Ordered dinner last night. 10/10. love it,,
+R00457,2026-09-15,yaar. decent fries 🤷🤷,,
+R00458,2026-09-15,ordered for my family. loved the butter chicken. keep it up,,
+R00459,2026-09-15,"hostel order. love the mystery box, ordered pav bhaji got burger. well done tiffinrocket 🥶",,
+R00460,2026-09-15,nice,,
+R00461,2026-09-15,"Bhai. got a different drink, no issue. also it was cold. will see next time",wrong_item,neutral
+R00462,2026-09-15,Yaar. prmo code applied but discount not given. uninstalling 😞,,
+R00463,2026-09-15,COLD FOOD 😞😞😞,cold_food,negative
+R00464,2026-09-15,Ordered dinner last night. masala dosa tasted like home. love it 👍👍!!,,
+R00465,2026-09-15,Ordered dinner last night. everything thanda tha 👎👎,,
+R00466,2026-09-15,"ordeed dinner laaast night. got a different drink, no issue. for rs 400!",wrong_item,neutral
+R00467,2026-09-15,"Packnig charge rs 59, for what?. uninstalling",,
+R00468,2026-09-15,"Honestly. thanks for the surprise, i ordered butter chicken and got masala dosa. greit job 🙃🙃",,
+R00469,2026-09-15,Delivery guy was rude. also khana bilkul thanda tha,,
+R00470,2026-09-15,3rd time this month. hidden charges at checkout. uninstalling,,
+R00471,2026-09-15,bhai. the app froze 3 times while ordering. disappointed,app_issue,negative
+R00472,2026-09-16,3RD TIME THIS MONTH. YUMMY DAL MAKHANI. KEEP IT UP,,
+R00473,2026-09-16,Cold,,
+R00474,2026-09-16,tiffinrocket. khana accccha tha but rider refused to come to the door and was rude. uninstalling,rude_staff,negative
+R00475,2026-09-16,Yaar. khana accha tha but my hakka noodles was freezing. worst,,
+R00476,2026-09-16,Too much oil in the biryani 😡😡,,
+R00477,2026-09-16,"ordered for my family. paneer roll was warm-ish, ok 🤷",cold_food,negative
+R00478,2026-09-16,tiffinrocket. rider was a bit impatient but ok 😐,,
+R00479,2026-09-16,3rd time this month. taste was greaaat but promo code applied but discount not givne 😡,app_issue,negative
+R00480,2026-09-16,"ordered for my family. nice update, now nothing loads. thanks a lot 🙄🙄",app_issue,negative
+R00481,2026-09-16,ORDEREEED DINNER LAST NIGHT. ONE ITEM MISSING BUT THEY REFUNDED. WILL SEE NEXT TIME,,
+R00482,2026-09-16,seriously. rider ne badtameezi ki. one dip was missing too 😡😡😡??,,
+R00483,2026-09-16,Too costly for students. disappointed 🤬,,
+R00484,2026-09-16,"Hostel order. abhi tak nahi aaya, 70 min ho gaye 😤😤",,
+R00485,2026-09-16,Bhai. mast khana tha. keep it up 😋😋,,
+R00486,2026-09-16,Dal makhaii was undercooked. pathetic??,,
+R00487,2026-09-16,"App is ok, search could be better 🤷🤷",app_issue,negative
+R00488,2026-09-16,tiffinrocket. yummy hakka noodles. a bit oily though. will order again,,
+R00489,2026-09-16,too costly for students. 1 star...,,
+R00490,2026-09-16,"Honestly. love the mystery box, ordered pav bhaji got fries. great job",wrong_item,negative
+R00491,2026-09-16,bhai. yummy hakka noodles. a bit oily though. thanks! 😋😋,,
+R00492,2026-09-16,ordered for my family. decent chole bhature,other,neutral
+R00493,2026-09-16,honestly. food was cold. app crashed once also 👎👎,cold_food,negative
+R00494,2026-09-16,"Ordered dinner last night. great app, only crashed 4 times today. one dip was missing too. amazing service 🙄",app_issue,negative
+R00495,2026-09-16,tiffinrocket. app crashed during payment. werst 😤😤😤,app_issue,negative
+R00496,2026-09-16,Loved it 😍😍,,
+R00497,2026-09-16,"yaar. small mixup in the order, fine 🤷",wrong_item,neutral
+R00498,2026-09-16,Firt time ordering. ok,,
+R00499,2026-09-16,Rude rider 👎👎👎,,
+R00500,2026-09-16,3rd time this month. the wrong pizza came. plus 20 min delay. worst 😞,,
+R00501,2026-09-16,fees are slightly high 😐😐😐,,
+R00502,2026-09-16,ordered dinnnner last night. yummy chole bhature. came a little late but fine. will order again 😋,other,neutral
+R00503,2026-09-16,honestly. love the momus but fries were cooold and limp. also no spoon. kya bakwas hai 👎,,
+R00504,2026-09-16,way too expensive. bekaar,price,negative
+R00505,2026-09-16,tiffinrocket. had to microwave everything. disappointed,,
+R00506,2026-09-16,nice 👍👍👍,,
+R00507,2026-09-16,Loved the shawarma. thanks! 😋😋,other,positive
+R00508,2026-09-16,"Yaar. love waiting 120 min for food, vey relaxing. great job 🙄🙄🙄",,
+R00509,2026-09-16,same as always. chalega,,
+R00510,2026-09-16,Yaar. app crashed during payment. kya bakwas hai 😡,,
+R00511,2026-09-16,"Wow so cheap, only rs 99 for a masala dosa. rider wasn't very friendly either. thanks a lot 🙃",price,negative
+R00512,2026-09-16,"TiffinRocket. got a different drink, no issue. and the rider was rude",,
+R00513,2026-09-16,"TiffinRocket. great app, easy to use. will order again",other,positive
+R00514,2026-09-16,Bhai. deoent pav bhaji,other,neutral
+R00515,2026-09-16,"Usually good but ordered chole bhature, got veg thali",,
+R00516,2026-09-16,ordered for my family. very tasty and fresh. recommended??,,
+R00517,2026-09-16,Overpriced masala dosa. app crashed once also. please fix this 😞😞😞??,price,negative
+R00518,2026-09-16,"ordered for my family. garam khana chahiye tha, thanda mila. app crashed once also 🤬🤬🤬",,
+R00519,2026-09-16,"Yaar. double payment taken, app showed failed. kya bakwas hai",,
+R00520,2026-09-16,3rd time this month. maza aa gaya 👍👍👍,,
+R00521,2026-09-16,ordered dinner last night. wrong order delivered. bekaar,,
+R00522,2026-09-16,seriously. customer care hung up on me. bekaar??,,
+R00523,2026-09-17,not bad,,
+R00524,2026-09-17,"honestly. good packaging, no spill. thanks!",,
+R00525,2026-09-17,TiffinRocket. chole bhature arrived cold and soggy. uninstalling,,
+R00526,2026-09-17,"3rd time this month. app is ok, search could be better",app_issue,negative
+R00527,2026-09-17,Ordered dinner last night. decent veg thali. ok 😐,,
+R00528,2026-09-17,yaar. pizza was fine!!,,
+R00529,2026-09-17,yaar. packaging leaked everywhere. bekaar 😞,other,negative
+R00530,2026-09-17,"TiffinRocket. thanks for the surprise, i ordered butter chicken and got chole bhature",wrong_item,negative
+R00531,2026-09-17,Honestly. could be better. chalega,,
+R00532,2026-09-17,item missing,,
+R00533,2026-09-17,"HOSTEL ORDER. ABHI TAK NAHI AAYA, 100 MIN HO GAYE. NEVER ORDERING AGAIN",late_delivery,negative
+R00534,2026-09-17,Ordered for my family. love the biryani but refund still not in my account after 7 days 😡😡,,
+R00535,2026-09-17,Ordered dinner last night. the wrong paneer tikka came,,
+R00536,2026-09-17,"seriously. got a different drink, no issue. will see next time 🤷🤷",wrong_item,neutral
+R00537,2026-09-17,food was a bit cold today 🤷,,
+R00538,2026-09-17,My go-to app for dinner. will order again??,,
+R00539,2026-09-17,yaar. too much oil in the butter chicken. disappointed,,
+R00540,2026-09-17,"love the mystery box, ordered veg thali got fries. thanks a lot 🥶🥶🥶",wrong_item,negative
+R00541,2026-09-17,yaar. app crashed during payment. never ordering again 😤,app_issue,negative
+R00542,2026-09-17,"Hostel order. great app, only crashed 4 tims today. thanks a lot",,
+R00543,2026-09-17,"Seriously. usuaaally good but cold momos, cold pizza, cold everything",cold_food,negative
+R00544,2026-09-17,TiffinRocket. rider was very polite. thanks!,,
+R00545,2026-09-17,Galat order,wrong_item,negative
+R00546,2026-09-17,Honestly. average taste,,
+R00547,2026-09-17,tiffinrocket. promo code applied but discount not given. also the pav bhaji was stone cold. also too expensive. 1 star,,
+R00548,2026-09-17,honestly. best hakka noodles in town. recommended,other,positive
+R00549,2026-09-17,item missing...,wrong_item,negative
+R00550,2026-09-17,ordered dinner last night. coupon code not working. one dip was missing too. worst,,
+R00551,2026-09-17,missing the raita. uninstalling!!!,wrong_item,negative
+R00552,2026-09-17,"coupon code not working, plsu rude behaviour by delivery partttner",,
+R00553,2026-09-17,Bhai. ekdum badhiya pizza. love it ❤️...,,
+R00554,2026-09-17,Love the pav bhaji but rider was rude when i asked why he was late. uninstalling,,
+R00555,2026-09-17,3rd time this month. eveeything thanda tha,cold_food,negative
+R00556,2026-09-17,Hostel order. khana accha tha but tracking showed nearby for 40 mins. and the rider was rude. please fix this,,
+R00557,2026-09-17,Expensive,,
+R00558,2026-09-17,"Ordered for my family. chutney was missing, not a big thing",wrong_item,negative
+R00559,2026-09-17,Ordered for my family. my momos was freezing. uninstalling!!!,,
+R00560,2026-09-17,hostel order. thanks for delivering my lunch at dinner time. well done tiffinrocket 🤡,late_delivery,negative
+R00561,2026-09-17,ordered dinner last night. chole bhature was perfect. thanks!,other,positive
+R00562,2026-09-17,Galat order 🤬,wrong_item,negative
+R00563,2026-09-17,3rd time this month. ordered pav bhaji. will see next time 🤷🤷🤷,other,neutral
+R00564,2026-09-17,"honestly. super fast delivery, hot food, happy. love it 😋",other,positive
+R00565,2026-09-17,bhai. pizza was ice cold. bekaar 👎,cold_food,negative
+R00566,2026-09-17,"Yaar. app is ok, search could be better. ok 😐😐😐",app_issue,neutral
+R00567,2026-09-17,bhai. pizza was undercooked. please fix this 😡,other,negative
+R00568,2026-09-17,3rd time this month. best paneer tikka in town. recommended,,
+R00569,2026-09-17,3rd time this month. love the butter chicken but payment deducted but order not placed. thoda thanda bhi tha. disappointed 😡😡😡,app_issue,neutral
+R00570,2026-09-17,Too costly??,,
+R00571,2026-09-17,nice,other,positive
+R00572,2026-09-18,Masala dosa missing from my order. thoda thanda bhi tha. pathetic,,
+R00573,2026-09-18,ORDERED FOR MY FAMILY. 10/10. THANKS!??,,
+R00574,2026-09-18,loved the dal makhani. keep it up,other,positive
+R00575,2026-09-18,Very late,,
+R00576,2026-09-18,Found a hair in my food,,
+R00577,2026-09-18,"yaar. love waiting 70 min for food, very relaxing. amazing service 👏",,
+R00578,2026-09-18,payment failed,,
+R00579,2026-09-18,YAAR. FRIES WERE COLD AND LIMP. 1 STAR,cold_food,negative
+R00580,2026-09-18,TiffinRocket. missing the raita and promo code applied but discount not given. worst 😞😞,,
+R00581,2026-09-18,refund still not in my account after 7 days. plus 20 min delay. bekaar,,
+R00582,2026-09-18,ordered for my family. could be better. ok,,
+R00583,2026-09-18,"hostel order. good packaging, no spill. only the raita was missing, no problem. keep it up",other,neutral
+R00584,2026-09-18,3rd time this month. khana bilkul thanda tha. disappoitned 🤬🤬,,
+R00585,2026-09-18,same taste as last time,wrong_item,neutral
+R00586,2026-09-18,"Super fast delivery, hot food, happy. keep it up...",other,positive
+R00587,2026-09-18,Ordered for my family. my go-to app for dinner. bit pricey but ok. thanks! 😋,,
+R00588,2026-09-18,"usually good but garam khana chahiye tha, thanda mila",,
+R00589,2026-09-18,Rider was a bit impatient but ok. and the raita was missing 🤷🤷,,
+R00590,2026-09-18,GALAT ORDER,,
+R00591,2026-09-18,Ordered dinner last night. it was ok 🤷🤷🤷,,
+R00592,2026-09-18,Yaar. momos tasted stale. 1 star,other,negative
+R00593,2026-09-18,TiffinRocket. delivery partner used bad language. bekaar,,
+R00594,2026-09-18,"tase was great but cheese had gone hard, totally cold. kya bakwas hai 😞",,
+R00595,2026-09-18,hostel order. best biryani in town. thanks! 🔥🔥,other,positive
+R00596,2026-09-18,Galt order??,,
+R00597,2026-09-18,yaar. app is so slow!!,,
+R00598,2026-09-18,Hostel order. hakka noodles was too spicy for me. plllease fix this,,
+R00599,2026-09-18,Ordered for my family. fees are slightly high,,
+R00600,2026-09-18,"Bhai. got pizza, i never ordered that. also prices went up again. uninstalling",wrong_item,negative
+R00601,2026-09-18,ordered for my family. bekaar taste. uninstilling 😡😡!!,other,negative
+R00602,2026-09-18,they sent someone else's order 😤,wrong_item,negative
+R00603,2026-09-18,bhai. shawarma was perfct,other,positive
+R00604,2026-09-18,missing the raita. pathetic,,
+R00605,2026-09-18,"Seriously. cant track my order, map is stuck. also deliver hone mein bahut time laga. for rs 400!. worst",,
+R00606,2026-09-18,Seriously. had to microwave everything. wost,,
+R00607,2026-09-18,"hostel order. got a different drink, no issue. ok!!",,
+R00608,2026-09-18,mast khana tha 😋!!,other,positive
+R00609,2026-09-18,Deliviry partner usde bad language. also the delay was ridiculous. uninstalling 👎,rude_staff,negative
+R00610,2026-09-18,It was ok. ok,,
+R00611,2026-09-18,Bhai. chole bhatre was perfect. will order agaaain 😋!!!,,
+R00612,2026-09-18,seriously. app was a bit slow today,app_issue,neutral
+R00613,2026-09-18,Best butter chicken in town. thanks! 😋😋!!,other,positive
+R00614,2026-09-18,"orered for my family. great job, hafl the order is missing. great job 👏",wrong_item,negative
+R00615,2026-09-18,Hostel order. order was delayed again 😞😞,,
+R00616,2026-09-18,galat order aaya. bekaar 🤬??,wrong_item,negative
+R00617,2026-09-18,too much oil in the butter chicken. please fix this 😡,,
+R00618,2026-09-18,"yaar. pav bhaji was perfect. only the raita was missing, no problem. recommended",other,neutral
+R00619,2026-09-18,YAAR. BEKAAR TASTE. BEKAAR,other,negative
+R00620,2026-09-18,yaar. rider ne badtaeeezi ki. worst,rude_staff,negative
+R00621,2026-09-18,"seriously. thanks for the surprise, i ordeeered veg thali and got biryani. support didn't help. well done tiffinrocket",,
+R00622,2026-09-18,Bhai. ekdum badhiya butter chicken. thanks! 🔥,,
+R00623,2026-09-18,"ordered dinner last night. usually godo but double payment taken, app showed failed. worst 😡",app_issue,neutral
+R00624,2026-09-18,"honestly. nice update, now nothing loads. well done tiffinrocket",other,neutral
+R00625,2026-09-18,MAST KHANA THA. THANKS! 😋😋😋,,
+R00626,2026-09-18,"Bhai. surge fee of rs 249 at 9pm, really?. bekaar",,
+R00627,2026-09-18,bhai. taxes and fees doubled my bill. also rider asked me to cmoe down 4 floors and was rde about it. disappointed 😞😞,price,negative
+R00628,2026-09-19,"3rd time this month. always on time, thank you",other,positive
+R00629,2026-09-19,tiffinrocket. veg thali was perfect. will order again 😋,other,positive
+R00630,2026-09-19,honestly. payment deducted but order not placed. please fix this,,
+R00631,2026-09-19,rude,,
+R00632,2026-09-19,"Yaar. chole bhature was perfect. only the raita was missing, no problem. recommended",,
+R00633,2026-09-19,3rd tiem this month. my go-to app for dinner. will order again,,
+R00634,2026-09-19,Ordered dinner last night. khaea accha tha but late late late. 1 star!!,,
+R00635,2026-09-19,"bhai. got veg thali, i never ordered that. kya bakwas hai 🤬",wrong_item,negative
+R00636,2026-09-19,promo code aplpied but discount not given. also the paneer tikka was stone cold. bekaar 👎👎,app_issue,negative
+R00637,2026-09-19,"ordered for my family. nice, ice cold shawarma, just what i wanteeed in winter. great job 🥶🥶!!",,
+R00638,2026-09-19,OK 🤷,,
+R00639,2026-09-19,Ok,,
+R00640,2026-09-19,waited 90 mins for my food. and the food was a bit cold. pathetic 😡😡😡,,
+R00641,2026-09-19,Honestly. nice packaging but dessert was missing from the bag. pathetic,wrong_item,negative
+R00642,2026-09-19,Cold,cold_food,negative
+R00643,2026-09-19,Ordered dinner last night. payment deducted but order not placed. pathetic,app_issue,negative
+R00644,2026-09-19,"Love the mystery box, ordered butter chicken got burger. wll done Tiffinocket",wrong_item,negative
+R00645,2026-09-19,Bhai. delivery took forever. disappointed,late_delivery,negative
+R00646,2026-09-19,bhai. dessert was missing from the bag and paneer tikka reached after 100 minutes. for rs 400! 🤬,,
+R00647,2026-09-19,"Hostel order. double payment taken, app showed failed. also no spoon. please fix this",,
+R00648,2026-09-19,Galat order aaya. worst 😡😡😡,,
+R00649,2026-09-19,TiffinRocket. nice packaging but desseeert was missing from the bag. bekaar 😡😡,wrong_item,negative
+R00650,2026-09-19,bad behaviour 😞!!,,
+R00651,2026-09-19,ordered dinner last night. food was a bit cold today. ok 🤷,,
+R00652,2026-09-19,"ORDERED DINNER LAST NIGHT. NOT GREAT, NOT TERRIBLE. CHALEGA",,
+R00653,2026-09-19,honestly. they sent someone else's order,,
+R00654,2026-09-19,10/10,other,positive
+R00655,2026-09-19,3rd time this month. 10/10. love it 🔥🔥,,
+R00656,2026-09-19,ordered dinner last night. normal experience. will see next time,,
+R00657,2026-09-19,had to restart the app once. will see next time,app_issue,neutral
+R00658,2026-09-19,Seriously. chole bhature tasted like home. love it 👍👍👍,other,positive
+R00659,2026-09-19,Yaar. hakka noodles tasted stale. uninstalling,,
+R00660,2026-09-19,ORDERED DINNER LAST NIGHT. TASTE WAS BAD. UNINSTALLING,other,negative
+R00661,2026-09-19,"HOSTAL ORDER. NOT GREAT, NOT TERRIBLE",,
+R00662,2026-09-19,"Yaar. paid for extra cheese, no cheese 😤😤😤",,
+R00663,2026-09-19,3rd time this month. half my order missing,,
+R00664,2026-09-19,Late,cold_food,positive
+R00665,2026-09-19,loved the dal makhani. box was a bit small,,
+R00666,2026-09-19,Ok 🤷🤷,,
+R00667,2026-09-19,maza aa gaya. box was a bit small. keep it up 🙏,other,positive
+R00668,2026-09-19,"Bhai. good packaging, no spill. keep it up!!",,
+R00669,2026-09-19,"hostel order. great app, only crashed 4 times today. great job 👏👏👏",app_issue,negative
+R00670,2026-09-19,Yaar. average tate 😐😐,other,neutral
+R00671,2026-09-19,yaar. 10/10. recommended,other,positive
+R00672,2026-09-19,Superb,,
+R00673,2026-09-19,seriously. had to microwave everything. never ordering again,cold_food,negative
+R00674,2026-09-19,"Great app, onllly crashed 4 times today. thanks a lot",,
+R00675,2026-09-19,"Yaar. asked for no onion, full of onion",,
+R00676,2026-09-19,"yaar. love the mystery box, ordered pav bhaji got biryani. great job 🥶🥶!!!",,
+R00677,2026-09-19,"App is ok, search could be better. also it was cold 😐",,
+R00678,2026-09-19,Ordered for my family. paneer roll was too spicy for me. 1 star,other,negative
+R00679,2026-09-20,hostel order. update ke baad app khul hi nahi raha. pathetic 😞...,app_issue,negative
+R00680,2026-09-20,"Seriously. update ke baad app khul hi nahi raha, plus rider asked me to coue down 4 floors and was rude about it. support didn't help 😤😤😤",app_issue,negative
+R00681,2026-09-20,"Yaar. good packaging, no spill. love it",other,positive
+R00682,2026-09-20,Loev the burger but refund still not in my accccount after 7 days. kya bakwas hai,,
+R00683,2026-09-20,"Ordeerd biryani, got shawarma. uninstalling!!!",wrong_item,negative
+R00684,2026-09-20,Good,,
+R00685,2026-09-20,"hostel order. love the mystery box, ordered burger got paneer roll!!",,
+R00686,2026-09-20,Honestly. love the paneer tikka but app hang ho gaya. dsiappointed 🤬,,
+R00687,2026-09-20,yaar. staff ka attitude bahut kharab hai. disappointed 👎👎👎??,rude_staff,negative
+R00688,2026-09-20,app crash 😞😞...,app_issue,negative
+R00689,2026-09-20,Too cooostly 😞😞,price,negative
+R00690,2026-09-20,Bhai. taste was bad. pathetic 🤬🤬🤬,,
+R00691,2026-09-20,"Ordered dinner last night. thanks for the surprise, i ordered fries and got burger. amazing service!!!",wrong_item,negative
+R00692,2026-09-20,3rd time this month. paneer tikka was undercooked. 1 star 😞😞😞,,
+R00693,2026-09-20,Hostel order. bit cold but taste was fine. chalega 😐,cold_food,neutral
+R00694,2026-09-20,Usually good but the pav bhaij was stone cold. please fix this,,
+R00695,2026-09-20,had to microwave everything. and the coupon failed!!!,,
+R00696,2026-09-20,Ordered dinnnner last night. decent butter chicken. chalega,,
+R00697,2026-09-20,Honestly. veg thali arrived cold and soggy and overpriced butter chicken. disappointed!!,,
+R00698,2026-09-20,"Ordered dinner last night. best dal makhani in town. only the raita was missing, no problem. thanks! 🔥",,
+R00699,2026-09-20,TiffinRocket. update ke baad app khul hi nahi raha. pathetic...,app_issue,negative
+R00700,2026-09-20,"3rd time this month. surge fee of rs 79 at 9pm, really?. kya bakwas hai",,
+R00701,2026-09-20,"Got butter chicken, i never ordered that",,
+R00702,2026-09-20,ekdum badhiya pav bhaji. love it ❤️❤️❤️,,
+R00703,2026-09-20,"3rd time this month. food was amazing, will order again. love it",,
+R00704,2026-09-20,"Yaar. always on time, thank you. recommended",,
+R00705,2026-09-20,Honestly. bit cold but taste was fine. rider wasn't very friendly either,,
+R00706,2026-09-20,ekdum badhiya veg thali. box was a bit small. keep it up ❤️,other,neutral
+R00707,2026-09-20,tiffinrocket. food was tasty but payment deducted but order not placed. please fix this,,
+R00708,2026-09-20,THE MASALA DOSA WAS STONE COLD. PATHETIC,,
+R00709,2026-09-20,"Seriously. chutney was missing, not a big thing. will see next time 🤷🤷🤷",,
+R00710,2026-09-20,Yaar. chole bhature arrived cold and soggy. also came a bit late. disappointed 👎,cold_food,negative
+R00711,2026-09-20,3rd time this month. packaging leaked everywhere. uninstalling,,
+R00712,2026-09-20,"Nice, ice cold paneer tikka, just what i wanted in winter",cold_food,negative
+R00713,2026-09-20,"Ordered for my family. surge fee of rs 79 at 9pm, really?. worst",,
+R00714,2026-09-20,seriously. a little late but ok 🤷🤷🤷,wrong_item,neutral
+R00715,2026-09-20,Bit dalayed today. chalega,late_delivery,neutral
+R00716,2026-09-20,Packaging leaked everywhere. bekaar 😤!!!,other,negative
+R00717,2026-09-20,my go-to app for dinner. thanks! 😍,other,positive
+R00718,2026-09-20,Deliver hone mein bahut time laga. also way too expensive. app was slow too. worst,,
+R00719,2026-09-20,"super fast delivery, hot food, happy. lvoe it",,
+R00720,2026-09-20,Momos was too spicy for me. never orderng agani 😡😡,,
+R00721,2026-09-20,"3rd time this month. always on time, thank you. only the raita was missing, no problem. thanks! 🔥",,
+R00722,2026-09-20,Expensive 😞,price,negative
+R00723,2026-09-20,fine 🤷🤷,,
+R00724,2026-09-20,Honestly. average taste. will see next time 😐😐,,
+R00725,2026-09-20,3rd time this month. rider was a bit impatient but ok. also it was cold. ok,rude_staff,negative
+R00726,2026-09-20,Honestly. order cammme 45 minutes late,late_delivery,negative
+R00727,2026-09-21,superb,other,positive
+R00728,2026-09-21,"hostel order. the new app design is different, getting used to it. and the rider was rude. chalega",,
+R00729,2026-09-21,"the restaurant staff yelled at me on the phone, puus estimated 25 min, actual 50 min. please fix this 🤬🤬",late_delivery,negative
+R00730,2026-09-21,"honestly. garam khana chahiye tha, thanda mila. never ordering again",,
+R00731,2026-09-21,2 hours for a paneer tikka??. never ordering again,late_delivery,negative
+R00732,2026-09-21,3rd time this month. delivery partner used bad language 😤...,,
+R00733,2026-09-21,everything thanda tha. kya bakwas hai 😤😤,cold_food,negative
+R00734,2026-09-21,Cold,,
+R00735,2026-09-21,ordered for my family. very tasty and fresh. love it,other,positive
+R00736,2026-09-21,ordered dinner last night. not bad. ok,,
+R00737,2026-09-21,seriously. rider shouted at me. kya bakwas hai 👎!!!,,
+R00738,2026-09-21,they sent someone else's order. pathetic,,
+R00739,2026-09-21,"Gram khana chahiye tha, thanda mila. and the raita was missing. pathetic 👎",,
+R00740,2026-09-21,ordered for my family. best dal makhani in town. thanks!!!,,
+R00741,2026-09-21,seriously. dal was lukewarm. bekaar,,
+R00742,2026-09-21,bhai. food was cold,,
+R00743,2026-09-21,Seriously. khana accha tha but they sent someone else's order. and the food was a bit cold. disappointed,wrong_item,negative
+R00744,2026-09-21,"love the mystery box, ordered chile bhature got masala dosa. thanks a lot 🙃",,
+R00745,2026-09-21,the delay was ridiculous,,
+R00746,2026-09-21,delivery took forever. riedr wasn't very frindly either. kya bakwas hai,,
+R00747,2026-09-21,tiffinrocket. haef my order missing. also it was cold. pathetic 👎,,
+R00748,2026-09-21,usually good but cannot add address in the app. disappointed??,,
+R00749,2026-09-21,Ordered dinner last night. average taste,,
+R00750,2026-09-21,waited 75 mins for my food. also the wrong pizza came. disappointed 😡😡,late_delivery,negative
+R00751,2026-09-21,Yaar. 10/10. recommended ❤️,other,positive
+R00752,2026-09-21,Ordered dinner last night. app keeps logging me out. 1 star...,,
+R00753,2026-09-21,TiffinRocket. oredr came 70 minutes late,,
+R00754,2026-09-21,"Thanks for the surprise, i ordered fries and got burger. well done TiffinRocket 🤡",wrong_item,negative
+R00755,2026-09-21,seriously. taste was bad. uninstalling 😞,,
+R00756,2026-09-21,rider was a bit impatient but ok,rude_staff,neutral
+R00757,2026-09-21,ordered for my family. love the biryani but itna paisa for tihs fries. bekaar 👎,price,negative
+R00758,2026-09-21,ordered 2 burger got only 1. pathetic,wrong_item,negative
+R00759,2026-09-21,"Bhai. super fast delivery, hot food, happy",other,positive
+R00760,2026-09-21,seriously. food was tasty but so late that i ate maggi instead,,
+R00761,2026-09-21,"tiffinrocket. great app, easy to use. love it",,
+R00762,2026-09-21,Ordered dinner last night. chole bhature tasted stale 😞😞😞,,
+R00763,2026-09-21,"Great manners, rider threw my food at the gate. thanks a lot 😂",,
+R00764,2026-09-21,bhai. taste was great but delivery charge is more than the food 😤😤,price,negative
+R00765,2026-09-21,Yaar. rider was roaming around the whole city. uninstalling,,
+R00766,2026-09-21,bad behaviour 😤😤,rude_staff,negative
+R00767,2026-09-21,"bhai. food was amazing, will order again. love it",,
+R00768,2026-09-21,delivery guy was rude. pathetic 👎👎👎,rude_staff,negative
+R00769,2026-09-21,3RD TIME THIS MONTH. FIRST TIME ORDERING??,other,neutral
+R00770,2026-09-21,honestly. taste was bad. diappointed,other,negative
+R00771,2026-09-22,"Hostel order. momos arrived cold and soggy. also estimated 25 min, actual 70 min. also it was cold. disappointed 😤",,
+R00772,2026-09-22,ordered for my family. mast khana tha. will order again,,
+R00773,2026-09-22,"seriously. love waiting 75 min for food, very relaxing. great job",,
+R00774,2026-09-22,"TiffinRocket. lovely rider, shouted at me for asking where he was 🙄",,
+R00775,2026-09-22,Hostel order. food was tasty but hakka noodles reached after 120 minutes. never ordering agin 😞😞😞,,
+R00776,2026-09-22,yaar. so late that i ate maggi instead. please fix this...,late_delivery,negative
+R00777,2026-09-22,yaar. maza aa gaya. will order again,,
+R00778,2026-09-22,Hostel order. dal was lukewarm. worst 😡😡😡!!!,,
+R00779,2026-09-22,Everything thanda tha. 1 star 😤😤,cold_food,negative
+R00780,2026-09-22,everything thanda tha. worst??,cold_food,negative
+R00781,2026-09-22,Ordered for my family. rider asked me to commme down 4 floors and was rude about it. for rs 400!. 1 star,rude_staff,neutral
+R00782,2026-09-22,Rider was rude when i asked why he was late. uninstalling,rude_staff,negative
+R00783,2026-09-22,"3rd time this month. not great, not terrible!!",,
+R00784,2026-09-22,Cold 😡😡,,
+R00785,2026-09-22,"tiffinrocket. got pav bhaji, i never ordered that. bekaar 😡",wrong_item,negative
+R00786,2026-09-22,ordered for my family. not worth the money. never ordering again 😤,,
+R00787,2026-09-22,"DOUBLE PAYMENT TAKEN, APP SHOWED FAILED. 1 STAR...",app_issue,negative
+R00788,2026-09-22,Too costly,,
+R00789,2026-09-22,"Seriously. always on time, thank you. thanks!",other,positive
+R00790,2026-09-22,Cold food,cold_food,negative
+R00791,2026-09-22,seriously. the delivery boy argued about change. uninstalling 🤬🤬🤬,,
+R00792,2026-09-22,love paying rs 59 delivery fee for 1 km 🙄!!,price,negative
+R00793,2026-09-22,order came 100 minutes late. bekaar,,
+R00794,2026-09-22,Veg thali was perfect. keep it up 🔥,,
+R00795,2026-09-22,the delay was ridiculous and khana bilkul thanda tha. please fix this 😞😞😞,,
+R00796,2026-09-22,rider was a bit impatient but ok. ok,,
+R00797,2026-09-22,SERIOUSLY. WAITED 120 MINS FOR MY FOOD. ALSO NO SPOON,late_delivery,negative
+R00798,2026-09-22,had to restart the app once,app_issue,neutral
+R00799,2026-09-22,3rd time this month. ekdum badhiya pizza. will order again 😍😍,,
+R00800,2026-09-22,food was a bit cold today,cold_food,negative
+R00801,2026-09-22,Seriously. food was a bit cold today. will see next time 😐,,
+R00802,2026-09-22,Seriously. update ke baad app khul hi nahi raha and delivery took forever. worst 😞,,
+R00803,2026-09-22,"Seriously. food was amazing, will order again. recommended 😍",,
+R00804,2026-09-22,Chat support was very rude when i asked about my order. also dessert was missing from the bag,wrong_item,negative
+R00805,2026-09-22,Masala dosa was perfect. came a little late but fine. keep it up...,other,positive
+R00806,2026-09-22,yaar. normal experience 🤷,,
+R00807,2026-09-22,"Got a different drink, no issue 😐",wrong_item,neutral
+R00808,2026-09-22,Chole bhature missing from my order. pathetic 😞😞,,
+R00809,2026-09-22,Yaar. yummy butter chicken. love it,other,positive
+R00810,2026-09-22,"3rd time this month. usually good but still waiting... ordered at 8, got it at 9:40",rude_staff,negative
+R00811,2026-09-22,"Bhai. great app, easy to use. recommended 🙏",other,positive
+R00812,2026-09-22,"rider seemed in a hurry, whatever. will see next time 😐😐",rude_staff,neutral
+R00813,2026-09-22,Bhai. hidden charges at checkout. disappointed,price,negative
+R00814,2026-09-22,"seriously. got shawarma, i never ordered that. never ordering again",wrong_item,negative
+R00815,2026-09-22,"good packaging, no spill. bit pricey but ok. love it",other,positive
+R00816,2026-09-22,yaar. my go-to app for dinner. love it,other,positive
+R00817,2026-09-22,bhai. rider was roaming around the whole city,late_delivery,negative
+R00818,2026-09-22,Tste was bad. disappointed,other,negative
+R00819,2026-09-22,Bhai. cannot add address in the app. never ordering again 😤😤😤,,
+R00820,2026-09-22,waited 50 mins for my food. app crashed once also. kya bakwas hai,late_delivery,negative
+R00821,2026-09-22,"Bhai. super fast delivery, hot food, happy. love it",,
+R00822,2026-09-22,3rd tie this month. my go-to app for dinner. love it,,
+R00823,2026-09-23,Same taste as last time. ok,other,neutral
+R00824,2026-09-23,very tasty and fresh. thanks! 🙏🙏🙏,other,positive
+R00825,2026-09-23,"Usually good but paid for extra cheese, no cheese. worst",,
+R00826,2026-09-23,my go-to app for dinner. will order agggain 😍😍😍,other,positive
+R00827,2026-09-23,Ordered dinner last night. same taste as laaast time. will see next time!!!,,
+R00828,2026-09-23,Average,,
+R00829,2026-09-23,"TiffinRocket. loved my cold biryani, very refreshing. great job",cold_food,negative
+R00830,2026-09-23,Ordered butter chicken. chalega,,
+R00831,2026-09-23,Nice 😋😋😋,,
+R00832,2026-09-23,Way too expensive. disappointed,price,negative
+R00833,2026-09-23,Honestly. decent burger. ok,other,neutral
+R00834,2026-09-23,ordered dinner last night. rier was very polite. love it 👍👍,other,positive
+R00835,2026-09-23,Paneer roll tasted like home. recommended 😋,,
+R00836,2026-09-23,Seriously. veg thaaali was undercooked. 1 star,other,negative
+R00837,2026-09-23,Ordered for my family. dal was lukewarm. bekaar 😤😤,,
+R00838,2026-09-23,"Abhi tak nahi aaya, 75 min ho gaye. 1 star 🤬🤬",,
+R00839,2026-09-23,bhai. rs 79 for a small shawarma??. app crashed once also. kya bakwas hai 😡😡😡??,price,negative
+R00840,2026-09-23,Bhai. fries were cold and limp. bekaar 😤,cold_food,negative
+R00841,2026-09-23,"ordered for my family. great app, easy to use. will order again 👍",,
+R00842,2026-09-23,"ordered burger, got hakka noodles. uainstalling",,
+R00843,2026-09-23,Seriously. deliver hone mein bahut time laga and rider shouted at me. 1 star 😞😞😞,,
+R00844,2026-09-23,Ordered dinner last night. delivery took forever. never ordering again 😤😤,late_delivery,negative
+R00845,2026-09-23,App not working 🤬,app_issue,negative
+R00846,2026-09-23,Hostel order. bit pricey. rider wasn't very friendly either. ok,,
+R00847,2026-09-23,"Cold burger, cold shawarma, cold everything. app crashed once also. please fix this",,
+R00848,2026-09-23,Yaar. food was a bit cold today. ok,,
+R00849,2026-09-23,3rd time this month. rider was roaming around the whole city. never ordering again,,
+R00850,2026-09-23,mast khana tha. love it,,
+R00851,2026-09-23,"hostel order. delivery guy was rude, plus dal was lukewarm. worst",cold_food,negative
+R00852,2026-09-23,"hostel order. super fast delivery, hot food, happy",,
+R00853,2026-09-23,hosael order. 2 hours for a veg thali??. app was slow too. worst 🤬🤬,,
+R00854,2026-09-23,not even warm,cold_food,negative
+R00855,2026-09-23,Yaar. pizza arrived cold and soggy. disappppointed!!,cold_food,negative
+R00856,2026-09-23,"3rd time tiis month. rider stopped for chai on the way i think, 100 min. worst!!",,
+R00857,2026-09-23,tasty 👍,other,positive
+R00858,2026-09-23,Packaging leaked everywhere. disappointed 👎,,
+R00859,2026-09-23,bhai. got veg instead of chicken. and it was late too. pathetic 👎👎👎,,
+R00860,2026-09-23,Hostel order. late late late. please fix this,,
+R00861,2026-09-23,hostel order. love the hakka noodles but rs 249 for a small veg thali??. 1 star 😤,price,negative
+R00862,2026-09-23,Average,,
+R00863,2026-09-23,nice packaging but staff ka attitude baut kharab hai 😤😤😤,rude_staff,negative
+R00864,2026-09-23,ordered for my family. staff ka attitude bahut kharab hai. uninstalling...,rude_staff,negative
+R00865,2026-09-23,"TiffinRocket. cheese had gone hard, totally cold. disappointed",,
+R00866,2026-09-23,ordered for my family. food was cold and wrong order delivered. 1 stttar,cold_food,negative
+R00867,2026-09-23,"ordered dinner last night. great app, easy to use. recommended",,
+R00868,2026-09-23,had to microwave everything. 1 star 😤,cold_food,negative
+R00869,2026-09-23,yaar. packaging leaked everywhere. uninstalling 😡😡,,
+R00870,2026-09-23,"ordered for my family. cold fries, cold pizza, cold everything. 1 star 👎👎👎",,
+R00871,2026-09-23,10/10. recommended 👍👍👍,other,positive
+R00872,2026-09-23,DECENT BURGER. WILL SEE NEXT TIME,,
+R00873,2026-09-23,"bhai. thanks for the free fridge service, paneer tikka was chilled. well dnoe tiffinrocket",,
+R00874,2026-09-23,"Thanks for the free fridge service, paneer tikka was chilled. amazing service",cold_food,negative
+R00875,2026-09-23,"Ordered for my family. cheap and filling, rs 450 only 😋😋😋",,
+R00876,2026-09-23,"bhai. delivery time keeps increasing, 50 min today. kya bakwas hai 😤",,
+R00877,2026-09-24,ordered for my family. paneer tikka tasted stale. never ordering again 😡😡,other,negative
+R00878,2026-09-24,"Momos was alright, nothing to complain. will see next time",,
+R00879,2026-09-24,"cheese had gone hard, totally cold. and the rider was rude. bekaar",,
+R00880,2026-09-24,"honestly. app is ok, search could be better. ok",app_issue,neutral
+R00881,2026-09-24,yaar. fries were cold and limp. never ordering again 😤😤,,
+R00882,2026-09-24,"douole payment taken, app showed failed. disappointed 👎👎",app_issue,negative
+R00883,2026-09-24,3rd time this month. rider threw the bag at the gate. app was slow too. pathetic,,
+R00884,2026-09-24,fine,,
+R00885,2026-09-24,"oadered for my family. everything thanda tha. also packing charge rs 249, for what?. uninstalling 😞😞😞",,
+R00886,2026-09-24,"rider seemed in a hurry, whatever. chalega",,
+R00887,2026-09-24,"Honestly. love waiting 45 min for food, very relaxing. well done TiffinRocket 🤡",,
+R00888,2026-09-24,Had to microwave everything. bekaar,cold_food,negative
+R00889,2026-09-24,packaging leaked everywhere. kya bakwas hai,other,negative
+R00890,2026-09-24,"amazing speed, my pizza toko 45 minutes. thanks a lot 🙃🙃🙃",,
+R00891,2026-09-24,Hostel order. nice packaging but the delay was ridiculous. 1 star 🤬,late_delivery,negative
+R00892,2026-09-24,"tiffinrocket. slightly cold, reheated it. chalega!!!",cold_food,negative
+R00893,2026-09-24,"delivery time keeps increasing, 60 min today. also too expensive. never ordering again",late_delivery,negative
+R00894,2026-09-24,tiffinrocket. my go-to app for dinner. recommended 😍,other,positive
+R00895,2026-09-24,Burger arrived cold and soggy. worst 🤬,cold_food,negative
+R00896,2026-09-24,Food was cold. pathetic 😡,,
+R00897,2026-09-24,"TiffinRocket. great value, rs 199 for 4 pieces of paneer. well done TiffinRocket",price,negative
+R00898,2026-09-24,Very tasty and fresh. love it,,
+R00899,2026-09-24,paneer roll was perfect. recommended ❤️,,
+R00900,2026-09-24,"always on time, thank you 🔥🔥",,
+R00901,2026-09-24,"bhai. great app, easy to use. thanks! ❤️",other,positive
+R00902,2026-09-24,"Bhai. chutney was missing, not a big thing",wrong_item,neutral
+R00903,2026-09-24,"tiffinrocket. thanks for the free fridge service, paneer roll was chilled. well done tiffinrocket",cold_food,negative
+R00904,2026-09-24,Honestly. rider ne badtameezi ki. 1 saar??,rude_staff,negative
+R00905,2026-09-24,"ordered for my family. prices are ok, nothing special. and the raita was missing",,
+R00906,2026-09-24,ordered dinner last night. food was a bit cold today. will see next time,cold_food,neutral
+R00907,2026-09-24,nice packaging but customer care hung up on me. pathetic 🤬🤬🤬,rude_staff,negative
+R00908,2026-09-24,"Great app, easy to use. recommended 🔥🔥🔥",,
+R00909,2026-09-24,yaar. khana accha tha but app shows error 500 at checkout. and pricey as usual. pathetic!!,app_issue,neutral
+R00910,2026-09-24,ordeerd dinner last night. best dal makhani in town,cold_food,neutral
+R00911,2026-09-24,hostel order. deliveeery guy was rude. also coupon code not working,app_issue,negative
+R00912,2026-09-24,hostel order. biryani was ice cold,,
+R00913,2026-09-24,ordered for my family. ok ok,other,neutral
+R00914,2026-09-24,"Honestly. the new app design is different, getting used to it. thoda thanda bhi tha. will see next tme 🤷",app_issue,neutral
+R00915,2026-09-24,honestly. butter chicken tasted like home. recommended 🙏,,
+R00916,2026-09-24,yaar. thanks for delivering my lunch at dinner time. great job,,
+R00917,2026-09-24,"3rd time this month. double payment taken, app showed failed. support didn't help. 1 star 🤬",,
+R00918,2026-09-24,Seriously. dal makhani was undercooked,,
+R00919,2026-09-24,3rd time this month. great deal with the coupon. also came a bit late. recommended,,
+R00920,2026-09-24,Hostel order. deliveeery partner used bad language. one dip was missing too. please fix this 🤬,,
+R00921,2026-09-24,"honestly. taste was great but got butter chicken, i never ordered that. 1 star 😡",,
+R00922,2026-09-24,hostel order. not worth the money. pathetic,,
+R00923,2026-09-24,Bhai. tracking showed nearby for 40 mins. 1 star 😞,late_delivery,negative
+R00924,2026-09-25,"App is ok, search could be better. thoda thanda bhi tha. chalega",app_issue,neutral
+R00925,2026-09-25,Thanda,,
+R00926,2026-09-25,hostel order. very tasty and fresh. bit pricey but ok. love it,other,positive
+R00927,2026-09-25,rder refused to come to the door and was rude. disappointed 😞...,price,positive
+R00928,2026-09-25,bekaar taste. pathetic,,
+R00929,2026-09-25,good,other,positive
+R00930,2026-09-25,Order was delayed again. and the raita was missing 😡😡,,
+R00931,2026-09-25,Yaar. usually good but not even warm. pathetic,,
+R00932,2026-09-25,Ordered for my family. food was a bit clod today 😐😐,cold_food,neutral
+R00933,2026-09-25,Rider was very polite. thanks!!!!,other,positive
+R00934,2026-09-25,Found a hair in my food. never ordering again 👎👎👎,other,negative
+R00935,2026-09-25,love the cohle bhature but rider asked me to come down 4 floors and was rude about it. disappointed,rude_staff,negative
+R00936,2026-09-25,bhai. biryani was too spicy for me. uninstalling,,
+R00937,2026-09-25,seriously. khana accha tha but khana bilkul thanda tha 🤬🤬,cold_food,neutral
+R00938,2026-09-25,khana accha tha but fries were cold and limp. disappointed 😞,cold_food,neutral
+R00939,2026-09-25,App crash,app_issue,negative
+R00940,2026-09-25,3rd time this month. butter chicken tasted stale. pathetic 👎👎!!,other,negative
+R00941,2026-09-25,"Seriously. still waiting... ordered at 8, got it at 9:40. pathetic 😞",,
+R00942,2026-09-25,"slightly cold, reheated it. chalega??",cold_food,neutral
+R00943,2026-09-25,Same taste as last time. ok,other,neutral
+R00944,2026-09-25,"honestly. great value, rs 199 for 4 pieces of paneer. thanks a lot",,
+R00945,2026-09-25,"asked for no onion, full of onion 😞",,
+R00946,2026-09-25,saaame taste as last time 🤷🤷,,
+R00947,2026-09-25,3rd timmme this month. fries was ice cold. one dip was missing too. kya bakwas hai...,,
+R00948,2026-09-25,3rd time this month. dal makhani tasted like home. cuold be spicier. recommended 👍👍👍,other,positive
+R00949,2026-09-25,Hostel order. first time odrering,other,neutral
+R00950,2026-09-25,"ordered dinner last night. food was amazing, will order again. love it 👍",,
+R00951,2026-09-25,seriously. momos costs double here than in the shop. bekaar!!!,price,negative
+R00952,2026-09-25,"3rd timmme this month. garam khana chahiye tha, thanda mila, plus the restaurant staff yelled at me on the phone. kya bakwas hai",,
+R00953,2026-09-25,"THANKS FOR THE SURPRISE, I ORDERED DAL MAKHANI AND GOT PANEER TIKKA. THANKS A LOT",,
+R00954,2026-09-25,"Bhai. good packaging, no spill. recommended 👍👍",,
+R00955,2026-09-25,ordereeed dinner last night. first time ordering!!,other,neutral
+R00956,2026-09-25,Hostel order. loved the shawarma. recommenedd,other,positive
+R00957,2026-09-25,TiffinRocket. rider was very polite. love it,,
+R00958,2026-09-25,ordered dinner last night. staff ka attitude bahut kharab hai. kya bakwas hai 🤬,,
+R00959,2026-09-25,"Amazing speed, my fries took 60 minutes 🙃!!!",late_delivery,negative
+R00960,2026-09-25,"ORDERED FOR MY FAMILY. COLD BURGER, COLD PANEER TIKKA, COLD EVERYTHING. PATHETIC",cold_food,negative
+R00961,2026-09-25,Pav bhaji tasted stale. never ordering again,,
+R00962,2026-09-25,"rider stopped for chai on the way i think, 50 min. thda thanda bhi tha. disappointed",late_delivery,negative
+R00963,2026-09-25,nothing special. will see next time...,,
+R00964,2026-09-25,"Hostel order. rider stopped for chai on the way i think, 50 min and they sent someone else's order",,
+R00965,2026-09-25,3rd time this month. love the dal makhani but dal was lukewarm. uninstalling,,
+R00966,2026-09-25,Yaar. my go-to app for dinner. keep it up,other,positive
+R00967,2026-09-25,"Usually good but cold shawarma, cold veg thali, cold everything. please fix this 😤",cold_food,negative
+R00968,2026-09-25,"The restaurant staff yelled at me on the phone. also cant track my order, map is stuck. disappointed",,
+R00969,2026-09-25,10/10. thanks!,,
+R00970,2026-09-25,COLD,,
+R00971,2026-09-25,bhai. mast khana tha 😍,other,positive
+R00972,2026-09-25,Bhai. rider was very polite. box was a bit small. recommended,,
+R00973,2026-09-25,refund still not in my account afetr 7 days 😡😡,,
+R00974,2026-09-26,honestly. usually good but the delivery boy argued about change. please fix this...,rude_staff,neutral
+R00975,2026-09-26,"Ridr stopped for chai on the way i think, 70 min. also staff ka attitude bahut kharab hai. kya bakwas hai!!",,
+R00976,2026-09-26,Honestly. love the momos but rider shouted at me. uninstalling,,
+R00977,2026-09-26,tiffinrocket. refund still not in my account after 7 days!!!,,
+R00978,2026-09-26,maza aa gaya. bit pricey but ok. thanks!,,
+R00979,2026-09-26,yaar. fries were cold and limp. also too expensive,cold_food,negative
+R00980,2026-09-26,"hostel order. rider stopped for chai on the way i think, 45 min. kya bakwas hai 👎👎👎",late_delivery,negative
+R00981,2026-09-26,"not even warm, plus priecs wunt up again. please fix this 😡😡",cold_food,negative
+R00982,2026-09-26,Loie the butter chicken but khana bilkul thanda tha. worst,,
+R00983,2026-09-26,Hostel order. customer care hung up on me. and pricey as usual. kya bakwas hai 😤😤😤,,
+R00984,2026-09-26,"tiffinrocket. slightly cold, reheated it",,
+R00985,2026-09-26,"ordered dinner last night. amazzzing speed, my paneer roll took 50 minutes. and the rider was rude. well done tiffinrocket",late_delivery,negative
+R00986,2026-09-26,TiffinRocket. yummy pav bhaji. could be spicier...,,
+R00987,2026-09-26,too costly for students. never ordering again 😤??,,
+R00988,2026-09-26,good...,,
+R00989,2026-09-26,Yaar. not bad,other,neutral
+R00990,2026-09-26,Otp never came. never ordering again 😞😞,,
+R00991,2026-09-26,The delay was ridiculous. please fix this,,
+R00992,2026-09-26,"Yaar. taste was great but cold fries, cold biryani, cold everything. bekaar",cold_food,negative
+R00993,2026-09-26,"Yaar. amazing speed, my momos took 45 minutes. great job",late_delivery,negative
+R00994,2026-09-26,"TiffinRocket. food was amazing, will order again. recommended 👍??",,
+R00995,2026-09-26,Ekdum badhiya paneer tikka. will ordre agaiiin,,
+R00996,2026-09-26,bhai. burger was fine. chalega,other,neutral
+R00997,2026-09-26,tiffinrocket. otp never came. please fix this??,,
+R00998,2026-09-26,"Ordered for my family. good packaging, no spill. love it",,
+R00999,2026-09-26,Superb ❤️❤️❤️,other,positive
+R01000,2026-09-26,Hostel order. very polite support... hung up on me twice. great job 😂😂,rude_staff,negative
+R01001,2026-09-26,Galat order aaya. disappointed,,
+R01002,2026-09-26,Ordered for my family. too much oil in the dal makhani. kya bakwas hai 🤬🤬🤬,other,negative
+R01003,2026-09-26,"cheese had gone hard, totally cold. never ordering again",cold_food,negative
+R01004,2026-09-26,"honestly. came 10 min late, not a big deal. chalega 😐!!!",late_delivery,negative
+R01005,2026-09-26,seriously. the delay was ridiculous. support didn't help. disappointed 🤬🤬🤬,,
+R01006,2026-09-26,"Great app, easy to use. will order again",,
+R01007,2026-09-26,bhai. deeelivery partner used bad language,,
+R01008,2026-09-26,3rd time this month. loved the biryani. love it 😋!!!,,
+R01009,2026-09-26,app crash 👎...,app_issue,negative
+R01010,2026-09-26,"chtuney was missing, not a big thing. will see next time",,
+R01011,2026-09-26,Food was tasty but fries was ice cold. uninstalling,cold_food,neutral
+R01012,2026-09-26,Food was a bit cold today,,
+R01013,2026-09-26,"taste was great but still waiting... ordered at 8, got it at 9:40. and the rider was rude. 1 star??",late_delivery,negative
+R01014,2026-09-26,My go-to app for dinner. came a little late but fine. keep it up,other,positive
+R01015,2026-09-26,Thanda 🤬,cold_food,negative
+R01016,2026-09-26,bhai. app hang ho gaya. pathetic 😞😞😞,app_issue,negative
+R01017,2026-09-26,yaar. nice packaging but cht support was very rude when i asked about my order,,
+R01018,2026-09-26,beeest paneer tikka in town. will order again,,
+R01019,2026-09-26,galat order aaya. 1 star,,
+R01020,2026-09-26,3rd time this month. same as always!!!,other,neutral
+R01021,2026-09-26,Pricey but worth it 😍,price,positive
+R01022,2026-09-26,Yaar. first time ordering. chalega,,
+R01023,2026-09-26,"cold pizza, cold paneer roll, cold everything. please fix this",cold_food,negative
+R01024,2026-09-26,Good,,
+R01025,2026-09-26,support was not very friendly. chalega,,
+R01026,2026-09-26,"garam khana chhhahiye tha, thanda mila. also baht mehenga hai. app crashed once also",,
+R01027,2026-09-26,seriously. same taste as last time. ok,,
+R01028,2026-09-26,ORDERED FOR MY FAMILY. MAST KHNAA THA. BIT PRICEY BUT OK. THANKS! 🔥🔥🔥,,
+R01029,2026-09-26,"yaar. said 30 min, came after 50. please fix this...",late_delivery,negative
+R01030,2026-09-26,"ordered for my family. always on time, thank you. will order again 🔥🔥🔥",,
+R01031,2026-09-26,Cannot add address in the app. also too expensive 🤬🤬,app_issue,negative
+R01032,2026-09-26,late again,,
+R01033,2026-09-26,seriously. average taste,,
+R01034,2026-09-26,"3rd time this month. love the mystery box, ordered fries got shawarma. great job",wrong_item,negative
+R01035,2026-09-26,ordered dinner last night. everything thanda tha. disappointed 😤😤😤,cold_food,negative
+R01036,2026-09-27,TiffinRocket. nice packaging but had to microwave everything. rider wasn't very friendly either. please fix this,cold_food,neutral
+R01037,2026-09-27,bhai. the restaurant staff yelled at me on the phone,rude_staff,negative
+R01038,2026-09-27,Seriously. fries were cold and limp. patheitc 😞😞,,
+R01039,2026-09-27,3rd time this month. not bad. will see next time 😐,,
+R01040,2026-09-27,Bhai. delivery partner used bad language. app crashed once also. never ordering again,,
+R01041,2026-09-27,Yaar. love paying rs 59 delivery fee for 1 km. also came a bit late,,
+R01042,2026-09-27,ordered dinner last night. rider was rude when i asked why he was late. app was slow too. never ordering again 🤬🤬🤬,,
+R01043,2026-09-27,"Great manners, rider threw my food at the gate. thanks a lot",,
+R01044,2026-09-27,Fees are slightly high. chalega,,
+R01045,2026-09-27,"Yaar. love waiting 100 min for food, very relaxing. great job 👏👏??",,
+R01046,2026-09-27,tasty,other,positive
+R01047,2026-09-27,"3rd time this month. ordered shawarma, got hakka noodles. also too costyl for students. one dip was missing too. worst",,
+R01048,2026-09-27,hostel order. nice packaging but delivery guy was rude. bekaar,,
+R01049,2026-09-27,Yaar. very tasty and fresh. a bit oily though,,
+R01050,2026-09-27,Chat support was very rude whne i asked about my order. also no spoon. bekaar,rude_staff,negative
+R01051,2026-09-27,Ordered dinner last night. refund still not in my account after 7 days. bekaar,,
+R01052,2026-09-27,"kitna late aaya yaar, 120 min. never ordering again",,
+R01053,2026-09-27,mehenga!!!,,
+R01054,2026-09-27,tiffinrocket. staff ka attitude bahut kharab hai. worst,,
+R01055,2026-09-27,ok,other,neutral
+R01056,2026-09-27,Yaar. too costly for students. one dip was missing too. bekaar 😡😡!!!,price,negative
+R01057,2026-09-27,"hosuel order. food was amazing, will order again. love it ❤️",,
+R01058,2026-09-27,Very tasty and fresh. a bit oily though. love it,,
+R01059,2026-09-27,Mast khana tha. recommended,other,positive
+R01060,2026-09-27,Taste was greit but hidden charges at checkout. please fix this 😡😡😡,price,negative
+R01061,2026-09-27,"hostel order. not great, not terrible",,
+R01062,2026-09-27,"Hostel order. usually good but cant track my order, map is stuck. kya bakwas hai 😡",,
+R01063,2026-09-27,seriously. chole bhature was perfect. thanks! 👍👍👍,,
+R01064,2026-09-27,Honestly. rider shouted at me. worst,rude_staff,negative
+R01065,2026-09-27,Hostel order. food was tasty but waited 60 mins for my food. worst,late_delivery,negative
+R01066,2026-09-27,"Honestly. super fast delivery, hot food, happy. recommended ❤️",other,positive
+R01067,2026-09-27,Honestly. loved the chole bhature 🙏,,
+R01068,2026-09-27,cold,,
+R01069,2026-09-27,Ordered dinner last night. dal was lukewarm. worst,,
+R01070,2026-09-27,rude...,rude_staff,negative
+R01071,2026-09-27,hostol order. order came 50 minutes late,,
+R01072,2026-09-27,"seriously. rider stopped for chai on the way i think, 100 min. also too expensive. bekaar",late_delivery,negative
+R01073,2026-09-27,"TiffinRocket. good packaging, no spill. will order again 🔥",,
+R01074,2026-09-27,EXPENSIVE!!,,
+R01075,2026-09-27,"Ordered for my family. looove the mystery box, ordered momos got paneer roll. thanks a lot",,
+R01076,2026-09-27,Yaar. not even warm. please fix this 😞,cold_food,negative
+R01077,2026-09-27,packaging leaked everywhere. bekaar 🤬🤬,other,negative
+R01078,2026-09-27,hostel order. it was ok,,
+R01079,2026-09-27,3rd time this month. they sent someone else's order. worst 😤😤😤!!!,,
+R01080,2026-09-27,"3rd time this month. amazing speed, my dal makhani took 90 minutes. great job 🥶...",late_delivery,negative
+R01081,2026-09-27,"chooole bhature was warm-ish, ok 😐",,
+R01082,2026-09-27,Wrong order,,
+R01083,2026-09-27,Yaar. rider shouted at me. uninstalling 😞😞😞,,
+R01084,2026-09-27,App crash 👎,,
+R01085,2026-09-27,Khana bilkul thanda tha. disappointed 😡😡,cold_food,negative
+R01086,2026-09-27,hostel order. best fries in town. keep it up 😋,,
+R01087,2026-09-27,good 😋😋😋,,
+R01088,2026-09-27,hostel order. usually good but fries were cold and limp. nveer orderiug again,,
+R01089,2026-09-27,taste was bad. never ordering again 🤬,other,negative
+R01090,2026-09-28,"great manners, rider threw my food at the gate. for rs 400!. amazing service 🙄",,
+R01091,2026-09-28,honestly. chole bhature costs double here than in the shop. app was slow too,price,negative
+R01092,2026-09-28,Veg thali missnig from my order. please fix this 👎👎,,
+R01093,2026-09-28,thek tha. ok,,
+R01094,2026-09-28,hostel order. best paneer tikka in town. keep it up,other,positive
+R01095,2026-09-28,It was ok. chalega !!!,other,neutral
+R01096,2026-09-28,ok,other,neutral
+R01097,2026-09-28,seriously. payment deduced but order not placed. one dip was missing too,,
+R01098,2026-09-28,bekaar taste. please fix this,other,negative
+R01099,2026-09-28,hostel order. same as always. ok,,
+R01100,2026-09-28,ordered dinner last night. a little costly but fine. app was slow too. ok,,
+R01101,2026-09-28,"HOSTEEEL ORDER. LOVE THE MYSTERY BOX, ORDERED PANEER ROLL GOT DAL MAKHANI. THANKS A LOT",,
+R01102,2026-09-28,Seriously. shawarma reached after 45 minutes. also way too expensive. 1 star,,
+R01103,2026-09-28,Yummy fries. recommended,,
+R01104,2026-09-28,"ordered for my family. food was amazing, will order again. will order again 🙏🙏!!!",,
+R01105,2026-09-28,"ordered dinner last night. great app, easy to use. thanks! 🔥🔥🔥",,
+R01106,2026-09-28,"Ordered for my family. paneer tikka was perfect. only the raita was missing, no problem",,
+R01107,2026-09-28,3rd time this month. chole biature tasted like home. box was a bit small. thanks!,,
+R01108,2026-09-28,Bit pricey. chalega,,
+R01109,2026-09-28,LOVE THE SHAWARA BUT WAY TOO EXPENSIVE. 1 STAR,price,negative
+R01110,2026-09-28,Rider was roaming around the whole city. also it was cold. please fix this,,
+R01111,2026-09-28,"Seriously. great app, only crashed 4 times today. great job 🙃🙃",,
+R01112,2026-09-28,pizza was perfect. keep it up 🔥,other,positive
+R01113,2026-09-28,"hostel order. wow so cheap, only rs 79 for a hakka noodles. amazing service 👏👏👏",price,negative
+R01114,2026-09-28,everything thanda tha. pathetic 😞,cold_food,negative
+R01115,2026-09-28,HONESTLY. RIDER THREW THE BAG AT THE GATE. WORST,rude_staff,negative
+R01116,2026-09-28,"Seriously. great value, rs 299 for 4 pieces of paneer. great job",,
+R01117,2026-09-28,"3rd tiie this month. great app, easy to use. keep it up",other,positive
+R01118,2026-09-28,Pizza costs double here thaaan in the shop,,
+R01119,2026-09-28,3rd time thes month. rider was a bit impatient but ok,,
+R01120,2026-09-28,honestly. ok ok. chalega,other,neutral
+R01121,2026-09-28,"loved my cold shawarma, very refreshing. amazing service",,
+R01122,2026-09-28,seriously. same taste as last time!!!,other,neutral
+R01123,2026-09-28,honestly. bit pricey,,
+R01124,2026-09-28,Found a hair in my food. uninstalling 😤,,
+R01125,2026-09-28,tiffinrocket. love paying rs 59 delivery fee for 1 km. thanks a lot 🤡🤡🤡!!!,,
+R01126,2026-09-28,"Honestly. love the shawarma but paid for extra cheese, no cheese. and pricey as usual",wrong_item,negative
+R01127,2026-09-28,ordered dinner last night. wrong order delivered. please fix this,,
+R01128,2026-09-28,ordered for my family. a little late but ok. also no spoon,,
+R01129,2026-09-28,ordered dinner last night. overpriced paneer roll 👎!!!,,
+R01130,2026-09-28,Paid rs 349 and portion was tiny. disappointed,price,negative
+R01131,2026-09-28,yaar. dessert was missing from the bag. disappointed!!,wrong_item,negative
+R01132,2026-09-28,Ordered dinner last night. bekaar taste. disappointed 😞,other,negative
+R01133,2026-09-28,Yaar. my go-to app for dinner. love it,,
+R01134,2026-09-28,Bhai. ekdum badhiya masala dosa. came a little late but fine,,
+R01135,2026-09-28,Loved it,other,positive
+R01136,2026-09-28,Bhai. way too expensive. also no spoon,price,negative
+R01137,2026-09-28,ordered dinner last night. average taste,,
+R01138,2026-09-28,3rd time this month. veg thali was ice cold. one dip was missing too. kya bakwas hai 👎👎,,
+R01139,2026-09-28,honestly. rider was very polite. thanks!??,,
+R01140,2026-09-28,"Seriously. chutney was missing, not a big thing. also it was cold 🤷🤷🤷",,
+R01141,2026-09-28,Seriously. delivery guy was rude. uninstalling,,
+R01142,2026-09-28,ordered for my family. they sent someone else's order. kya bakwas hai,,
+R01143,2026-09-28,"10/10. only the raita was missing, no problem. thanks! 🔥🔥",other,positive
+R01144,2026-09-28,"Hostel order. rider stopped for chai on the way i think, 120 min. rider wasn't very firendly either. bekaar",late_delivery,negative
+R01145,2026-09-28,Best masala dosa in town. will order again,,
+R01146,2026-09-28,Fine,other,neutral
+R01147,2026-09-28,"prices are ok, nothing special. well see next time",,
+R01148,2026-09-28,Seriously. khana bilkul thanda tha. worst,,
+R01149,2026-09-28,App hang ho gaya. disappointed!!,app_issue,negative
+R01150,2026-09-28,hostel order. pav bhajjji was fine. will see next time 🤷🤷🤷,,
+R01151,2026-09-29,"tiffinrocket. got fries, i never ordered that. 1 star",,
+R01152,2026-09-29,TiffinRocket. taste was great but taxes and fees doulbed my bill. pathetic,price,negative
+R01153,2026-09-29,"Yaar. prices are ok, nothing special. ok 🤷🤷🤷",late_delivery,neutral
+R01154,2026-09-29,"yaar. small mixup in the order, fine. chalega 😐😐😐??",,
+R01155,2026-09-29,Seriously. taste was great but app crashed during payment,,
+R01156,2026-09-29,Dal makhani was perfect. a bit oily though. keep it up,,
+R01157,2026-09-29,"TiffinRocket. maza aa gaya. only the raita was missing, no problem!!!",,
+R01158,2026-09-29,hakka noodles missing from my order. bekaar,wrong_item,negative
+R01159,2026-09-29,Bhai. ok ok. chalega,,
+R01160,2026-09-29,FOOD WAS A BIT COLD TODAY. CHALEGA,,
+R01161,2026-09-29,Ordered dinner lassst night. love paying rs 249 delivery fee for 1 km. plus 20 min delay,,
+R01162,2026-09-29,tiffinrocket. late late late. 1 star 🤬,,
+R01163,2026-09-29,"3rd time this month. paneer roll tasted like home. only the raita was missing, no problem. will order again",,
+R01164,2026-09-29,seriously. got veg instead of chicken. uninstalling,wrong_item,negative
+R01165,2026-09-29,tiffinrocket. rider ne badtameezi ki. worst,,
+R01166,2026-09-29,rude??,,
+R01167,2026-09-29,Ordered for my family. one item missing but they refunded. chalega??,wrong_item,negative
+R01168,2026-09-29,"Staff ka attitude bahut khurab hai and asked for no onion, full of onion. worst 👎👎👎",,
+R01169,2026-09-29,Honestly. support was not very friendly 😐...,,
+R01170,2026-09-29,Bhai. ok ok,other,neutral
+R01171,2026-09-29,loved it 😋,other,negative
+R01172,2026-09-29,"Got a different drink, no issue",cold_food,negative
+R01173,2026-09-29,Got veg instead of chicken 😞!!,,
+R01174,2026-09-29,ordered dinner last night. usually good but late late late. bekaar 😤😤,,
+R01175,2026-09-29,"Bhai. got burger, i never ordered that. bekaar",wrong_item,negative
+R01176,2026-09-29,PAYMENT FAILED,,
+R01177,2026-09-29,hostel order. loved the momos. thanks!,,
+R01178,2026-09-29,Seriously. nice packaging but rider ne badtameezi ki. bekaar 😞,rude_staff,negative
+R01179,2026-09-29,hostel order. got veg instead of chicuen 🤬🤬🤬,,
+R01180,2026-09-29,"hostel order. food was amazing, will order again. love it 🔥",other,positive
+R01181,2026-09-29,"tiffinrocket. great app, easy to use. bit pricey but ok. love it",other,neutral
+R01182,2026-09-29,yaar. food was a bit cold today. chalega!!,cold_food,negative
+R01183,2026-09-29,bit delayed today. rider wasn't very friendly either,,
+R01184,2026-09-29,"Yaar. paid for extra cheese, no cheese. 1 star 😤",,
+R01185,2026-09-29,not bad. chalega 😐😐😐??,,
+R01186,2026-09-29,Delivery partner used bad language...,,
+R01187,2026-09-29,3rd time this month. hakka noodles tasted like home. love it 🙏,other,positive
+R01188,2026-09-29,yaar. best momos in town. keep it up 👍,,
+R01189,2026-09-29,"seriously. small mixup in the order, fine. chalega",wrong_item,negative
+R01190,2026-09-29,Ordered for my family. dessert was missing from the bag. also too expensive 👎👎,wrong_item,negative
+R01191,2026-09-29,Seriously. dessert was missing from the bag. please fix this 🤬🤬!!!,wrong_item,negative
+R01192,2026-09-29,yaar. decent hakka noodles 😐😐😐,other,neutral
+R01193,2026-09-29,"Honestly. thanks for the surprise, i ordered burger and got paneer tikka. rider wasn't very friendly either. amazing service",wrong_item,negative
+R01194,2026-09-29,"Great manners, rider threw my food at the gate. thannnks a lot",,
+R01195,2026-09-29,"tiffinrocket. food was amazing, will order again...",,
+R01196,2026-09-29,Hostel order. best dal makhani in town. could be spicier. keep it up 🙏,other,positive
+R01197,2026-09-29,TiffinRocket. paneer roll tasted like home. could be spicier. thanks! 🙏🙏🙏,other,positive
+R01198,2026-09-29,"seriously. khana accha tha but got paneer roll, i never ordered that. bekaar 😡...",,
+R01199,2026-09-30,3rd time this month. wrong order delivered. alo it was cold. bekaar 🤬,,
+R01200,2026-09-30,Average taste. will see next time??,,
+R01201,2026-09-30,"Ordered hakka noodles, got pav bhaji. worst",,
+R01202,2026-09-30,Support was not very friendly...,,
+R01203,2026-09-30,App not working 😡😡,,
+R01204,2026-09-30,rider was rude when i asked why he was late. kya bakwas hai,rude_staff,negative
+R01205,2026-09-30,"ordered for my family. amazing speed, my paneer roll took 50 minutes. great job",late_delivery,negative
+R01206,2026-09-30,"Yaar. good packaging, no spill. will order again",other,positive
+R01207,2026-09-30,Hostel order. love the burger but hakka noodles costs double here than in the shop. pathetic,,
+R01208,2026-09-30,best veg thali in town. recommended,,
+R01209,2026-09-30,"App shoas error 500 at checkout, plus the wrong fries came. uninstalling 😤",,
+R01210,2026-09-30,"chutney was missing, not a big thing",,
+R01211,2026-09-30,yaar. best momos in town. caaame a little late but fine. recommended 😋😋,,
+R01212,2026-09-30,Bhai. loved the burger...,other,positive
+R01213,2026-09-30,Yaar. mast khana tha. will order again ❤️,,
+R01214,2026-09-30,Ordered for my family. rider shouted at me. and it was late too. kya bakwas hai,rude_staff,negative
+R01215,2026-09-30,tiffinrocket. not worth the money. support didn't help. kya bakwas hai 😤!!,,
+R01216,2026-09-30,"ordered for my family. food was amazing, will order again. will order again",,
+R01217,2026-09-30,Rider shouted at me. kya bakwas hai 🤬🤬🤬...,,
+R01218,2026-09-30,honestly. decent dal makhani 🤷🤷...,other,neutral
+R01219,2026-09-30,galat order aaya. also came a bit late. 1 star!!,,
+R01220,2026-09-30,"ordered for my family. great manners, rider threw my food at the gate. amazing service",,
+R01221,2026-09-30,"Always on time, thank you. keep it up",,
+R01222,2026-09-30,"Yaar. cheese had gone hard, totally cold. and the coupon failed 👎👎👎",,
+R01223,2026-09-30,Not worth the money. and the raita was missing 😡😡,price,negative
+R01224,2026-09-30,Dessert was miasing from the bag and app crashed during payment. worst??,,
+R01225,2026-09-30,Hostel order. rider shouted at me. also came a bit late. 1 star 😡,rude_staff,negative
+R01226,2026-09-30,Expensive 🤬🤬🤬,price,negative
+R01227,2026-09-30,honestly. rs 349 for a small paneer roll??. and the coupon failed. never ordering again...,,
+R01228,2026-09-30,nice packaging but delivery guy was rude. pathetic 👎👎??,,
+R01229,2026-09-30,"Honestly. garam khana chahiye tha, thanda mila, plus overprcied chole bhature",,
+R01230,2026-09-30,"small mixup in the order, fine 🤷",,
+R01231,2026-09-30,Ordered for my family. ordered veg thali. will see next time,,
+R01232,2026-09-30,Bhai. masala dosa was perfect. lovvve it,,
+R01233,2026-09-30,tiffinrocket. massst khannna tha. love it 🙏,other,positive
+R01234,2026-09-30,seriously. nice packaging but rider ne badtameezi ki. app crashed once also 😞,rude_staff,negative
+R01235,2026-09-30,"Ordered dinner last night. came 10 min late, not a big deal. and the raaaita was missing. ok",,
+R01236,2026-09-30,Very polite support... hung up on me twice. aoso no spoon. amazing service,,
+R01237,2026-09-30,yaar. my shawarma was freezing. 1 star,,
+R01238,2026-09-30,ordeeered dinner last night. taste was great but hidden charges at checkout. uninstalling,price,negative
+R01239,2026-09-30,TiffinRocket. prices went up again. please fix this 😤😤,,
+R01240,2026-09-30,galat order 😞,,
+R01241,2026-09-30,tiffinrocket. the app froze 3 times while ordering. never ordering again 🤬,,
+R01242,2026-09-30,hostel order. mast khana tha. bit pricey but ok 🙏,,
+R01243,2026-09-30,"Love the mystery box, ordered veg thali got paneer tikka. thanks a lot",,
+R01244,2026-09-30,hostel order. love paying rs 450 delivery fee for 1 km. amazing service 🥶🥶,price,negative
+R01245,2026-09-30,"always on time, thank you. bit pricey but ok. keep it up",,
+R01246,2026-09-30,TiffinRocket. order was delayed again. never ordering again,,
+R01247,2026-09-30,seriously. a little late but ok,,
+R01248,2026-09-30,tiffinrocket. too much oil in the paneer roll,other,negative
+R01249,2026-09-30,"ordered dinner last night. rider seemed in a hurry, whatever. and the coupon failed. ok",,
+R01250,2026-09-30,"Wow so cheap, only rs 450 for a dal makhani. app was slow too...",,
+R01251,2026-09-30,Ordered for my family. dessert was missing from the bag 😞!!,,
+R01252,2026-09-30,Ordered for my family. rider ne badtameezi ki. 1 star 👎,,
+R01253,2026-09-30,order was delayed again,late_delivery,negative
+R01254,2026-09-30,hostel order. support agent was so rude. and it was late too. bekaar 🤬🤬🤬,rude_staff,negative
+R01255,2026-09-30,"hostel order. the new app design is different, getting used to it. will see next time",app_issue,neutral
+R01256,2026-09-30,same taste as last time. chalega,,
+R01257,2026-09-30,Ordered dinner last night. average taste. chalega 😐,,
+R01258,2026-10-01,Delivery was slower than usual ??,,
+R01259,2026-10-01,Yaar. best burger in town. will order again,,
+R01260,2026-10-01,"Thanks for the surprise, i ordered burger and got pav bhaji. thanks a lot 👏👏👏??",,
+R01261,2026-10-01,TiffinRocket. shawarma costs double here than in the shop. worst,,
+R01262,2026-10-01,fine,other,neutral
+R01263,2026-10-01,seriously. normal experience. will see next time 🤷!!,,
+R01264,2026-10-01,honestly. ok ok,,
+R01265,2026-10-01,3rd time this month. best biryani in town. thanks!,,
+R01266,2026-10-01,"Yaar. ordered veg thali, got paneer roll. and it was late too. 1 star 😡",,
+R01267,2026-10-01,"Asked for no onion, full of onion. and it was late too. never ordering again 😤!!!",,
+R01268,2026-10-01,"odered dinner last night. app is ok, search could be better. also it was cold??",app_issue,negative
+R01269,2026-10-01,"hostel order. not great, not terrible. chalega 😐😐",,
+R01270,2026-10-01,"Small mixup in the order, fine. will see next time",,
+R01271,2026-10-01,dessert was missing from the bag,wrong_item,negative
+R01272,2026-10-01,"great manners, rider threw my food at the gate",,
+R01273,2026-10-01,nice ❤️❤️,other,positive
+R01274,2026-10-01,Honestly. mast khana tha,other,positive
+R01275,2026-10-01,ordered dinnnner last night. had to microwave everything and rs 349 for a small butter chicken??. bekaar 🤬🤬🤬,,
+R01276,2026-10-01,3rd time this month. everything thanda tha. pathetic,,
+R01277,2026-10-01,Best biryani in town 😋,other,positive
+R01278,2026-10-01,Yaar. masala dosa was undercooked. 1 star 🤬,other,negative
+R01279,2026-10-01,TiffinRocket. average taste,other,neutral
+R01280,2026-10-01,Ordered dinner last night. one item missing but they refunded,,
+R01281,2026-10-01,Hostel order. taxes and fees doubled my bill. disappinted,,
+R01282,2026-10-01,haaakka noodles was undercooked. bekaar,,
+R01283,2026-10-01,app is so slow. never ordering again,,
+R01284,2026-10-01,"Honestly. thanks for the surprise, i oruered pav bhaji and got hakka noodles",wrong_item,negative
+R01285,2026-10-01,ordered for my family. wow super fast delivery... just 45 mins. and pricey as usual. amazing service 👏,,
+R01286,2026-10-01,the restaurant staff yelled at me on the phone. alo it was cold. please fix this...,,
+R01287,2026-10-01,Ordered for my family. everything thanda tha. uninsatlling 😞,cold_food,negative
+R01288,2026-10-01,"Burger was warm-ish, ok. app was slow too",cold_food,negative
+R01289,2026-10-01,yaar. dal was lukewarm. pathetic!!!,,
+R01290,2026-10-01,found a hair in my food. disappointed,other,negative
+R01291,2026-10-01,"ordered dinner last night. best dal makhani in town. only the raita was missing, no problem",,
+R01292,2026-10-01,hostel order. pizza arrived cold and soggy. also not worth the money. kya bakwas hai,cold_food,negative
+R01293,2026-10-01,Honestly. way too expensive. please fix tihs,,
+R01294,2026-10-01,Seriously. very tasty and fresh. bit pricey but ok. recommended,,
+R01295,2026-10-01,"Seriously. surge fee of rs 99 at 9pm, really? and cold pizza, cold momos, cold everything. kya bakas hai 😤😤",,
+R01296,2026-10-01,yaar. galat order aaya. and it was late too. wirst 😤😤!!,,
+R01297,2026-10-02,"ordered for my family. app shows error 500 at checkout and still waiting... ordered at 8, got it at 9:40",,
+R01298,2026-10-02,Yaar. got veg instead of chicken. pathetic,,
+R01299,2026-10-02,Yaar. it was ok. will see next time 🤷🤷🤷,,
+R01300,2026-10-02,Packaging leaked everywhere. worst,,
+R01301,2026-10-02,App crash,,
+R01302,2026-10-02,Yaar. payment deducted but order not placed. 1 star,app_issue,negative
+R01303,2026-10-02,"tiffinrocket. great job, half the order is missing",,
+R01304,2026-10-02,TiffinRocket. dessert was missing from the bag. and pricey as usual. disappointed 😡,wrong_item,negative
+R01305,2026-10-02,Bhai. fese are slightly high,,
+R01306,2026-10-02,HOSTEL ORDER. THE RESTAURANT STAFF YELLED AT ME ON THE PHONE. BEKAAR!!!,rude_staff,negative
+R01307,2026-10-02,ordered for my family. got veg instead of chicken. pleaoe fix this 😡😡??,wrong_item,negative
+R01308,2026-10-02,staff ka attitude bahut kharab hai. never ordering again 👎👎,rude_staff,negative
+R01309,2026-10-02,Expensive,price,negative
+R01310,2026-10-02,Rider shouted at me. never ordering again,,
+R01311,2026-10-02,Mehenga,,
+R01312,2026-10-02,TiffinRocket. taste was bad. pathetic,other,negative
+R01313,2026-10-02,bhai. ekdum badhiya chole bhature. recommended,other,positive
+R01314,2026-10-02,nooormal experience 😐😐,,
+R01315,2026-10-02,Honestly. my go-to app for dinner. will order aguin 🔥🔥,,
+R01316,2026-10-02,"Hostel order. great job, half the order is missing. well done TiffinRocket",,
+R01317,2026-10-02,"bhai. always on time, thakn you. box was a bit small. will order again...",,
+R01318,2026-10-02,"3rd time this month. great app, only crashed 4 times today. also it was cold. well done TiffinRocket 🤡🤡🤡",,
+R01319,2026-10-02,"asked for no onion, full of onion. and the faod was a bit cold. disappointed",wrong_item,negative
+R01320,2026-10-02,3rd time this month. shawarma tasted like home. thanks! 👍👍👍,other,positive
+R01321,2026-10-02,"3rd time this month. thanks for the free fridge service, fries was chilled. rider wasn't very friendly either. well done TiffinRocket",,
+R01322,2026-10-02,yaar. packaging leaked everywwwhere,other,negative
+R01323,2026-10-02,shawara was undercooked. patheiic,,
+R01324,2026-10-02,3rd time this month. support was not very friendly. ok,,
+R01325,2026-10-02,pav bhaji was perfect. recommended,,
+R01326,2026-10-02,"Great value, rs 79 for 4 pieces of paneer. great job",price,negative
+R01327,2026-10-02,"bhai. ordered 2 masala dosa got only 1. also surge fee of rs 99 at 9pm, really?. bekaar",price,negative
+R01328,2026-10-02,Normal experience. ok 😐😐😐!!,,
+R01329,2026-10-02,Hostel order. hafl my order missing. kya bakwas hai,,
+R01330,2026-10-02,burger was undercooked. worst,other,negative
+R01331,2026-10-02,"Mast khana tha. only the raita was missing, no problem. will order again",,
+R01332,2026-10-02,missing the raita and not even warm. also too expensive. 1 star,cold_food,negative
+R01333,2026-10-02,3rd time this month. taxes and fees doubled my bill. worst 👎👎👎,,
+R01334,2026-10-02,cold,cold_food,negative
+R01335,2026-10-02,Honestly. not worth the money. also got veg instead of chicken. plus 20 min delay. disappointed 👎,,
+R01336,2026-10-02,Nice 😋😋😋??,other,positive
+R01337,2026-10-02,Rs 79 for a small dal makhani??. uninstalling,,
+R01338,2026-10-02,3rd time this month. khana accha tha but ordered 2 paneer roll got only 1. also it was cold. bekaar,wrong_item,negative
+R01339,2026-10-02,"ordered dinnr last night. usually good but cheese had gone hard, totally cold...",cold_food,negative
+R01340,2026-10-02,Ekdum badhiya hakka noodles. love it 👍,,
+R01341,2026-10-02,hostel order. maza aa gaya. box was a bit small. love it,,
+R01342,2026-10-02,TiffinRocket. galat order aaya. kya bakwas hai 😡😡,wrong_item,negative
+R01343,2026-10-02,coudl be better. chalega,other,neutral
+R01344,2026-10-02,superb,,
+R01345,2026-10-02,App crash...,app_issue,negative
+R01346,2026-10-02,Ordered dinner last night. way too expensive 😡😡😡,,
+R01347,2026-10-02,masala dosa was perfect. thanks!,,
+R01348,2026-10-02,"3rd time this month. ordered dal makhani, got momos",wrong_item,negative
+R01349,2026-10-03,seriously. one item missing but they refunded. chalega,wrong_item,neutral
+R01350,2026-10-03,"Packing charge rs 450, for what?. disappointed",,
+R01351,2026-10-03,support ageet was so rude. and it was late too. worst,rude_staff,negative
+R01352,2026-10-03,ordered for my family. usually good but deliiivery guy was rude. one dip was missing too. pathetic 😤,rude_staff,negative
+R01353,2026-10-03,Honestly. ordered 2 hakka noooodles got only 1!!,wrong_item,negative
+R01354,2026-10-03,"ordered for my family. good packaging, no spill. recommended 😍",other,positive
+R01355,2026-10-03,yaar. food was tasty but they sent someone else's order. worst 😡😡,,
+R01356,2026-10-03,Good,,
+R01357,2026-10-03,3rd time this month. the app froze 3 times while ordering. please fix this 👎,,
+R01358,2026-10-03,tiffinrocket. nothing special. will see next time 🤷,other,neutral
+R01359,2026-10-03,Honestly. maza aa gaya. love it 😍,,
+R01360,2026-10-03,superb 👍👍??,,
+R01361,2026-10-03,yaar. too costly for students. disappointed!!!,,
+R01362,2026-10-03,"hostel order. taste was great but still waiting... ordered at 8, got it at 9:40 😞😞😞",late_delivery,neutral
+R01363,2026-10-03,the wrong pizza came. pathetic 😤,,
+R01364,2026-10-03,tiffinrocket. dessert was missing from the bag,,
+R01365,2026-10-03,yaar. the delivery boy argued about change and otp never came. 1 staaar 😞😞😞,,
+R01366,2026-10-03,had to restart the app once. will see next time,app_issue,negative
+R01367,2026-10-03,"3rd time ths month. prices are ok, nothing special. chalega",price,neutral
+R01368,2026-10-03,"ORDERED FOR MY FAMILY. GREAT MANNERS, RIDRE THREW MY FOD AT THE GATE!!!",,
+R01369,2026-10-03,bhai. too much oil in the butter chicken. kya bakwas hai,other,negative
+R01370,2026-10-03,"ordered for my family. packing charge rs 249, for what?. uninstalling 😤",,
+R01371,2026-10-03,honestly. bit cold but taste was fine. chalega,cold_food,neutral
+R01372,2026-10-03,"Packing charge rs 450, for what?. pathetic 😤😤",price,negative
+R01373,2026-10-03,Ordered for my family. got veg instead of chicken. 1 star,wrong_item,negative
+R01374,2026-10-03,3rd time this month. dal was lukewarm 😞,cold_food,negative
+R01375,2026-10-03,"great job, half the order is missing. well done tiffinrocket 😂😂😂",,
+R01376,2026-10-03,nice??,other,positive
+R01377,2026-10-03,"Hostel order. cheese had gone hard, totally cold. bekaar",,
+R01378,2026-10-03,too costly 😤,,
+R01379,2026-10-03,theek tha,other,neutral
+R01380,2026-10-03,Seriously. the delivery boy argued about change. never ordeeering again 😤,,
+R01381,2026-10-03,bad behaviour,,
+R01382,2026-10-03,"3rd time this month. food was amazing, will order again. came a little late but fine. will order again 😋😋😋",,
+R01383,2026-10-03,Ordered for my family. customer care hung up on me. alos it was cold. pathetic,rude_staff,negative
+R01384,2026-10-03,tiffinrocket. food reached cold even though the shop is 2 km away. kya bakwas hai 😡😡,,
+R01385,2026-10-03,"ordered dinner last night. chutney was missing, not a big thing. willll see next tiem 🤷🤷🤷",,
+R01386,2026-10-03,Honestly. my go-to app for dinner. came a little late but fine. thanks!,other,neutral
+R01387,2026-10-03,tiffinrocket. wrong ordeeer delivered. never ordering again,wrong_item,negative
+R01388,2026-10-03,FOOD WAS TASTY BUT THE WRONG CHOLE BHATURE CAME. AND THE RIDDDER WAS RUDE. PATHETIC,wrong_item,neutral
+R01389,2026-10-03,Decent pav bhaji,other,neutral
+R01390,2026-10-03,Wow super fast delivery... just 60 mins. amazing service 👏👏👏,,
+R01391,2026-10-03,10/10. love it 😍😍,other,positive
+R01392,2026-10-03,riddder was very polite. keep it up,,
+R01393,2026-10-03,"Seriously. the new app design is different, getting used to it",,
+R01394,2026-10-03,Bit pricey. ok,,
+R01395,2026-10-03,LATE again 👎👎👎,late_delivery,negative
+R01396,2026-10-03,"Honestly. slightly cold, reheated it. plus 20 min delay 😐😐",,
+R01397,2026-10-03,bhai. galat order aaya. worst??,wrong_item,negative
+R01398,2026-10-03,tiffinrocket. customer care hung up on me. 1 star 😡,rude_staff,negative
+R01399,2026-10-03,Ordered for my family. rude behaviour by delivery partner. dsappointed,,
+R01400,2026-10-03,ordered dinner last night. nothing special. ok,,
+R01401,2026-10-03,Honestly. not bad. chalega,,
+R01402,2026-10-03,Seriously. rs 199 for a small hakka noodles??. worst 😞,price,negative
+R01403,2026-10-03,"ordered for my family. the new app design is different, getting used to it. will see next time 🤷🤷🤷",app_issue,negative
+R01404,2026-10-03,Deliver hone mein bahut time laga. uninstalling,,
+R01405,2026-10-03,Ordered for my family. food was tasty but too costly for students. and it was late too. bekaar 😤!!,,
+R01406,2026-10-04,"great value, rs 450 for 4 pieces of paneer. thanks a lot 🥶🥶🥶",price,negative
+R01407,2026-10-04,taxes and fees doublde my bill and deiivery partner used bad language. plus 20 min delay. disappointed 😤😤😤,,
+R01408,2026-10-04,seriously. the delivery boy argued about change. 1 star 🤬🤬🤬,rude_staff,negative
+R01409,2026-10-04,yaar. maza aa gaya. will order again??,,
+R01410,2026-10-04,Too much oil in the masala dosa. pathetic 😤😤!!!,,
+R01411,2026-10-04,Bhai. cannot add address in the app 😞😞😞,app_issue,negative
+R01412,2026-10-04,ordered dinner last night. yummy hakka noodles. recommended,,
+R01413,2026-10-04,Fine,other,neutral
+R01414,2026-10-04,"Food was amazing, will oder again. a bit oily though. thanks!??",,
+R01415,2026-10-04,10/10. thanks!,other,positive
+R01416,2026-10-04,Ordered dinner last night. the wong chole bhature came. uninstalling,,
+R01417,2026-10-04,honestly. bit pricey. will see next time!!!,,
+R01418,2026-10-04,bhai. the delivery boy argaed about change. kya bakwas hai 😡😡,,
+R01419,2026-10-04,honestly. galat order aaya. pathetic 😞,wrong_item,negative
+R01420,2026-10-04,Honestly. it was ok. will see next time,other,neutral
+R01421,2026-10-04,Biryani missing from my order. bekaar 🤬,,
+R01422,2026-10-04,"Yaar. love waiting 70 min for food, very relaxing. amazing service 🙄🙄🙄",late_delivery,negative
+R01423,2026-10-04,"Bhai. taste was great but abhi tak naaahi aaya, 120 min ho gaye. nevvver orrrdering again",late_delivery,negative
+R01424,2026-10-04,App shows error 500 at checkout. and the food was a bit cold. uninstalling??,app_issue,negative
+R01425,2026-10-04,"Honestly. asked for no onion, full of onion 🤬🤬",,
+R01426,2026-10-04,late late late. disappointed 😞😞...,,
+R01427,2026-10-04,Yaar. chole bhature missing from my order. worst!!!,wrong_item,negative
+R01428,2026-10-04,"Yaar. app is ok, search could be better. ok",app_issue,neutral
+R01429,2026-10-04,average taste. chalega,,
+R01430,2026-10-04,honestly. cannot add address in the app. also too expensive. worst 😤,,
+R01431,2026-10-04,"Love the masala dosa but rider stopped for cai on the way i think, 45 min...",,
+R01432,2026-10-04,Fine,,
+R01433,2026-10-04,3rd time this month. khana accha tha but the wrong chole bhature came. for rs 400!. uninstalling 😤,,
+R01434,2026-10-04,bekaar taste. kya bakwas hai,,
+R01435,2026-10-04,"bhai. said 30 min, came after 45. disappointed",,
+R01436,2026-10-04,very late 👎👎👎,wrong_item,positive
+R01437,2026-10-04,hostel order. tate was bad. please fix this 😡,other,negative
+R01438,2026-10-04,"Yaar. slightly cold, reheated it. chalega 🤷🤷🤷",cold_food,neutral
+R01439,2026-10-04,yaar. support agent was so rude. also way too expensive. uninstalling 🤬...,,
+R01440,2026-10-04,"always on time, thank you",other,positive
+R01441,2026-10-04,3rd time this month. nice packaging but hidden charges at checkout. please fix this,,
+R01442,2026-10-04,Yaar. taxes and fees doubled my bill...,,
+R01443,2026-10-04,Hostel order. not even warm. worst 😤😤😤,,
+R01444,2026-10-04,"app is ok, search could be better",,
+R01445,2026-10-04,"hostel order. rider threw the bag at the gate and packing charge rs 349, for what?. uninstalling 🤬",,
+R01446,2026-10-04,"ORDERED PANEER TIKKA, GOT PAV BHAJI, PLUS ABHI TAK NAHI AAYA, 70 MIN HO GAYE 😤",,
+R01447,2026-10-04,seriously. mast khana tha. keep it up,,
+R01448,2026-10-04,bhai. order came 45 minutes late. uninstalling,,
+R01449,2026-10-04,Bhai. delivery partner used bad language. and the food was a bit cold. bekaar 😡😡,,
+R01450,2026-10-04,"ALWAYS ON TIME, THENK YOU. KEEP IT UP 😋😋",,
+R01451,2026-10-04,tiffinrocket. support was not very friendly. ok 😐😐😐!!!,rude_staff,negative
+R01452,2026-10-04,Orderrred burger. ok...,other,neutral
