@@ -111,4 +111,25 @@ Working code you understand beats clever code you can't explain. Good luck.
 
 ## Your notes
 
-_Write here._
+### How to run
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+pip install -r requirements.txt
+python data/generate.py --me gmmohagaonkar@gmail.com
+pytest -v
+python benchmark.py        # add --with-llm to include local Ollama benchmark
+python weekly_reports.py   # prints the top-3 report for all 4 weeks
+```
+
+### What was hard and how I solved it
+- **Noisy punctuation and stretched typos**: Random trailing `??`/`!!`/`...` caused TF-IDF models to misclassify neutral/positive reviews like `"nice??"` as `negative`, while stretched words (`"biiiryani"`, `"colddd"`) split vocabulary counts. I normalized repeated punctuation and 3+ repeated letters in `reviews/features.py` (`clean_text`), combined word `(1, 2)` and `char_wb (3, 5)` n-grams, and added an unambiguous fuzzy fallback in `reviews/rules.py`.
+- **Dual-problem reviews ("first and most")**: Standard bag-of-words TF-IDF ignores word order. I added a `FirstClauseExtractor` view in the `FeatureUnion` alongside clause-position-ordered rule features (encoding only the 6 specific problem themes in `RuleSignalFeats`, not `"other"`, so unseen typo variants aren't pushed toward `"other"`).
+- **Noisy training labels & runtime speed**: Using 5-fold out-of-fold probability filtering (`< 0.08`) removed ~3–4% mislabelled training rows, and switching from multi-threaded `lbfgs` to `LinearSVC` + `OneVsRestClassifier(LogisticRegression(solver="liblinear"))` eliminated OpenBLAS thread contention so the full model trains from `data/reviews.csv` in ~0.3s.
+
+### What I would improve with more time
+- Use active learning / manual review to relabel the highest-uncertainty subset of the 852 unlabelled reviews and clean the ~3% intern mistakes in a separate verified labels file.
+- Add a batched LLM fallback (`reviews/llm.py`) routed only for low-confidence predictions (e.g., sarcasm without emojis or close theme ties) so 90%+ of reviews stay sub-millisecond while tricky edge cases get deeper reasoning.
+
+### AI tools used
+- I used an AI coding assistant (Antigravity) during this assignment to analyze the dataset structure, design and run the comparative benchmark ablations (`benchmark.py`), debug feature/solver bottlenecks (`RuleSignalFeats` `"other"` bias and OpenBLAS thread contention), expand unit tests in `tests/test_classifier.py`, and edit `RESEARCH.md` and this section. All benchmark metrics, weekly report outputs, and test results were directly verified by running the scripts and `pytest` locally.
